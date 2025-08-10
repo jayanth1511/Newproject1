@@ -1,0 +1,178 @@
+Font Tag
+========
+1.size attribute
+-----------------
+Font size tag is used to increase size of text with the help of 'size' attribute      
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <font size="1">Font Size 1</font><br>
+    <font size="2">Font Size 2</font><br>
+    <font size="3">Font Size 3</font><br>
+    <font size="4">Font Size 4</font><br>
+    <font size="5">Font Size 5</font><br>
+    <font size="6">Font Size 6</font><br>
+    <font size="7">Font Size 7</font><br>
+    <font size="8">Font Size 8</font>
+</body>
+</html>
+
+face
+-------
+Font face tag is used to write in different types of Fonts.eg Times New Roman.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <font face="Times New Roman" size="5">Times New Roman</font><br>
+    <font face="Verdana" size="5">Verdana</font><br>
+    <font face="Algerian" size="5">ALGERIAN</font><br>
+    <font face="Lucida Handwriting" size="5">Lucida Handwriting</font>
+</body>
+</html>
+
+input type='image'
+==================
+without using img tag we can insert images in web page with the help of type attribute.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="image" name="" src="mobile2.png" id="">
+    <input type="button" name="ok" value="ok">
+</body>
+</html>
+
+ul-unordered list-type attribute
+----------------------------------
+type='circle' circles will come instead of dots which come by default when we use unordered list tag.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul type="circle">
+        <li>
+        Mounika
+        </li>
+        <li>
+            Akshita
+        </li>
+        <li>
+            Tharak
+        </li>
+    </ul>
+    <ul>
+        <li>
+        Mounika
+        </li>
+        <li>
+            Akshita
+        </li>
+        <li>
+            Tharak
+        </li>
+    </ul>
+</body>
+</html>
+
+div & span tags
+-----------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=div, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="color: red;">
+        <p>Welcome to Arcus Infotech</p>
+        <p>Welcome to Arcus Infotech</p>
+    </div>
+    <div>
+        <p>Welcome to Arcus <span style="color: blue;">Infotech</span></p>
+    </div>
+</body>
+</html>
+
+div tag used to work on particular sections.
+span tag to work on small part in a particular section.
+
+h1 align='centre','left','right'
+=================================
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="left">Arcus Infotech</h1>
+    <hr width="150%" align="left" color="blue">
+    <h2 align="right">Python Developer</h2>
+    <h3 align="center">Java Developer</h3>
+    <h1 align="left">Mounika</h1>
+    <h2 align="right">Akshita</h2>
+    <h3 align="center">Tharak</h3>
+    <hr width="50%" align="right" color="red" height="20px">
+</body>
+</html>
+
+<address></address>
+=====================
+address tag is used to write the address in a special format.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Please reach to us at <address style="color: red;">House No 2,Near Ameerpeth </address></body></p><p><address>Metro Station,Ameerpeth</p></address>
+</body>
+</html>
+
+SVG
+=======
+SVG stands for Scalable Vector Graphics.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML_5</title>
+</head>
+<body>
+    <svg width="800" height="400">
+        <rect width="200" height="200" stroke="red" stroke-width="5" fill="blue">
+    </svg>
+
+    
+
+</body>
+</html>
+
+
+

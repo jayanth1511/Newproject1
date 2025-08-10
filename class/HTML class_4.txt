@@ -1,0 +1,259 @@
+List tags in HTML & HTML5:
+==========================
+HTML & HTML5 supports list tags.The main objective of list tags is the 
+content on the web in list format.It is used to create drop menus in header
+navigations.list tags are divided into two types
+
+->Order list
+->Unorder list
+
+
+->Order list:
+============
+<ol>
+<li></li>
+---
+---
+<li></li>
+</ol>
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+        <h1><tt>=====WELCOME TO IHUB FOR IT COURSES====</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <ol>
+        <li>Full Stack Python development</li>
+        <li>Full Stack Java development</li>
+        <li>Angular with TypeScript</li>
+        <li>ReactJs & React_Native with JavaScript</li>
+        <li>Python with automation</li>
+        <li>Python with selenium</li>
+        <li>Full Stack DOT_NET development</li>
+        <li>Manual Testing</li>
+
+    </ol>
+    <hr>
+
+   
+</body>
+</html>
+
+->Unorder list:
+==============
+<ul>
+<li>---</li>
+<li>----</li>
+<ul>
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+        <h1><tt>=====WELCOME TO IHUB FOR IT COURSES====</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <ul>
+        <li>Full Stack Python development</li>
+        <li>Full Stack Java development</li>
+        <li>Angular with TypeScript</li>
+        <li>ReactJs & React_Native with JavaScript</li>
+        <li>Python with automation</li>
+        <li>Python with selenium</li>
+        <li>Full Stack DOT_NET development</li>
+        <li>Manual Testing</li>
+
+    </ul>
+    <hr>
+
+   
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+        <h1><tt>=====WELCOME TO IHUB FOR IT COURSES====</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <ol>
+        <li>Full Stack Python development
+
+            <ul>
+                <li>Core Python</li>
+                <li>Advance Python</li>
+                <li>FrontEnd technologies</li>
+                <li>Django</li>
+                <li>Flask_Rest_Ful</li>
+                <li>FastAPI</li>
+            </ul>
+        </li>
+        <li>Full Stack Java development
+            <ul>
+                <li>Core Java</li>
+                <li>Advance Java</li>
+                <li>Spring</li>
+                <li>Spring Boot</li>
+            </ul>
+
+
+        </li>
+        <li>Angular with TypeScript</li>
+        <li>ReactJs & React_Native with JavaScript</li>
+        <li>Python with automation</li>
+        <li>Python with selenium</li>
+        <li>Full Stack DOT_NET development</li>
+        <li>Manual Testing</li>
+
+    </ol>
+    <hr>
+
+   
+</body>
+</html>
+=================================================================================================================================================
+
+Definition list (dl)
+======================
+A definition list is not a list of items.This is a list of terms & explanation of the terms.A definition list starts with the <dl> tag.Each definition -list term starts with the <dt> tag.Each definition list definition starts with <dd> tag.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body bgcolor="red">
+    <dl>
+        <dt>Coffee</dt>
+        <dd>Hot drink</dd>
+        <dt>Fruits</dt>
+        <dd>Banana,Apple</dd>
+    </dl>
+</body>
+</html>
+
+
+Working with table tag:
+======================
+HTML & HTML5 supports table tag.It is a paired tag.The main objective of 
+table is represent the content into rows and column format or tabular format
+
+<table>
+<tr>
+<th></th>
+</tr>
+<tr>
+<td></td>
+</tr>
+</table>
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+        <h1><tt>=====WELCOME TO I_HUB_STORE FOR PRODUCT DETAILS====</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <table border="9">
+            <tr>
+                <th>Pid</th>
+                <th>Pname</th>
+                <th>Price</th>
+                <th>Company</th>
+                <th>M_date</th>
+                <th>Exp_date</th>
+            </tr>
+            <tr>
+                <td>1001</td>
+                <td>Mobile</td>
+                <td>27000.0</td>
+                <td>Samsung</td>
+                <td>12/12/2023</td>
+                <td>12/12/2024</td>
+            </tr>
+            <tr>
+                <td>1002</td>
+                <td>Mobile</td>
+                <td>29000.0</td>
+                <td>Samsung</td>
+                <td>12/12/2023</td>
+                <td>12/12/2024</td>
+            </tr>
+            <tr>
+                <td>1003</td>
+                <td>Mobile</td>
+                <td>39000.0</td>
+                <td>Samsung</td>
+                <td>12/12/2023</td>
+                <td>12/12/2024</td>
+            </tr>
+            <tr>
+                <td>1004</td>
+                <td>Mobile</td>
+                <td>49000.0</td>
+                <td>Samsung</td>
+                <td>12/12/2023</td>
+                <td>12/12/2024</td>
+            </tr>
+        </table>
+    </center>
+    
+    <hr>
+
+   
+</body>
+</html>
+
+

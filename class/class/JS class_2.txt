@@ -1,0 +1,334 @@
+prompt() or window.prompt():
+===========================
+It is a dailog box in JavaScript.The main objective of prompt() or
+window.prompt() is read value from keyboard.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var a=window.prompt("Enter the value of a:")
+        window.alert('The value of a is:'+a)
+        document.write('The value of a is:'+a)
+        console.log("The value of a is:"+a)
+    </script>
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var a=window.prompt("Enter the value of a:")
+        var b=window.prompt('Enter the value of b:')
+        var obj1=a+b 
+        document.write("The result is:"+obj1)
+        
+    </script>
+    
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var a=window.prompt("Enter the value of a:")
+        document.write("The value of a:"+a)
+        document.write("<hr>")
+        document.write("Data type is:",typeof(a))
+       
+       
+        
+    </script>
+    
+</body>
+</html>
+
+Typecasting in JavaScript:
+=========================
+JavaScript supports typecasting methodlogy.It is process or methodlogy to convert
+from one data typ to another data type.JavaScript provides following methods
+
+->parseInt()
+->parseFloat()
+->Number()
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var a=parseInt(window.prompt("Enter the value of a:"))
+        var b=parseInt(window.prompt("Enter the value of b:"))
+        var obj1=a+b 
+        document.write("The sum is:"+obj1)
+    </script>
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var a=parseFloat(window.prompt("Enter the value of a:"))
+        var b=parseFloat(window.prompt("Enter the value of b:"))
+        var obj1=a+b 
+        document.write("The sum is:"+obj1)
+    </script>
+    
+</body>
+</html>
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var a=Number(window.prompt("Enter the value of a:"))
+        var b=Number(window.prompt("Enter the value of b:"))
+        var obj1=a+b 
+        document.write("The sum is:"+obj1)
+    </script>
+    
+</body>
+</html>
+
+
+Data types in JavaScript:
+========================
+JavaScript supports data types.In JavaScript we do have two types
+data types
+
+->Primitive data type
+->Non primitive data type
+
+->Primitive data type:
+=====================
+Primitive data type can be represent as a variable can hold one value at time.Following
+are the primitive data type in JavaScript.
+
+->number data type
+->string data type
+->boolean data type
+->null data type 
+->undefine data type
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+       var Product_Id=1001  
+       var Product_Price=156.56
+       var Product_Name="Apple"
+       var Product_Status=null
+        var Product_Status = true 
+        var a=undefined ----------------------------------(undefined data type is declared like this)
+       document.write("Product_Id is:"+Product_Id)
+       document.write("<br>")
+       document.write("Data type is:"+typeof(Product_Id))
+       document.write("<br>")
+       document.write("Product_Price is:"+Product_Price)
+       document.write("<br>")
+       document.write("Data type is:"+typeof(Product_Price))
+       document.write("<br>")
+       document.write("Product_Name is:"+Product_Name)
+       document.write("<br>")
+       document.write("Data type is:"+typeof(Product_Name))
+       document.write("<br>")
+       document.write("Product_Status is:"+Product_Status)
+       document.write("<br>")
+       document.write("Data type is:"+typeof(Product_Status))
+       document.write('Data type is:'+a)
+
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Product_Status = true 
+        document.write("Product_Status is:"+Product_Status)
+        document.write("<hr>")
+        document.write("Data type is:"+typeof(Product_Status))
+
+
+    </script>
+
+    
+</body>
+</html>
+
+
+->undefine data type:
+=====================
+undefine data type can be occured if we are using variable name and defining 
+it value then undefine data type will occur.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Eid 
+        document.write("The result is:"+Eid)
+        document.write("<hr>")
+        document.write("Data type is:"+typeof(Eid))
+    
+
+    </script>
+
+    
+</body>
+</html>
+
+
+->Non primitive data type
+=========================
+Non primitive data type can be represent as a variable can hold atleat one value or 
+more than one value as well.Following are non primitive data type in JavaScript.
+
+->An array data type
+->An object data type(JSON)
+->Regex object data type
+
+
+->An array data type:
+====================
+JavaScript supports an array data type which can hold both homogenious and 
+hetrogenious objects.In javaScript we can write an array  data type in three
+ways
+
+->Using an array literal
+->Using an instance of an array
+->Using an array constructor.
+
+

@@ -1,0 +1,465 @@
+reduce() with nameless function:
+===============================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        const Emp_Salary=[12000,17000,19000,21000,22000]
+        const Total_Salary=Emp_Salary.reduce(function(x1,x2)
+        {
+            return x1+x2
+        })
+        document.write("Total salary is:"+Total_Salary)
+    </script>
+
+    
+    
+</body>
+</html>
+
+
+reduce() with arrow function(=>):
+================================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        const Emp_Salary=[12000,17000,19000,21000,22000,27000]
+        const Total_Salary=Emp_Salary.reduce((x1,x2)=>(x1+x2))
+        document.write("Total salary is:"+Total_Salary)
+        
+        
+    </script>
+
+    
+    
+</body>
+</html>
+
+
+OOSL in JavaScript:
+===================
+JavaScript supports object oriented script language.
+
+
+What is class?
+--------------
+Class a template or blueprint or design.
+
+class Class_Name 
+{
+}
+
+What is an object?
+=================
+An object is a physical exitance of class or real time enity.
+
+
+class I_HUB 
+{
+}
+var obj1 = new I_HUB() ---> an object creation in JS
+
+
+Constuctor in javascript:
+=========================
+JavaScript supports two types of constuctor
+->non parameterized constuctor
+->parametered consttuctor
+
+->non parameterized constuctor:
+===============================
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        class I_HUB 
+        {
+            constructor()
+            {
+                document.write("This is non-parameterized constuctor")
+                document.write("<hr>")
+            }
+        }
+        var i1 = new I_HUB()
+    </script>
+
+
+    
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        class Product_Details
+        {
+            constructor(Pid,Pname,Price,Company)
+            {
+               this.Pid=1001 
+               this.Pname="LAPTOP"
+               this.Price=23000 
+               this.Company="DELL"
+            }
+        }
+        var p1 = new Product_Details()
+        document.write("Pid is:"+p1.Pid)
+        document.write("<hr>")
+        document.write("Pname is:"+p1.Pname)
+        document.write("<hr>")
+        document.write("Price is:"+p1.Price)
+        document.write("<hr>")
+        document.write("Company is:"+p1.Company)
+      
+    </script>
+
+
+    
+    
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        class Product_Details
+        {
+            constructor(Pid,Pname,Price,Company)
+            {
+               this.Pid=1001 
+               this.Pname="LAPTOP"
+               this.Price=23000 
+               this.Company="DELL"
+            }
+            m1()
+            {
+                document.write("Pid is:"+this.Pid)
+                document.write("<hr>")
+                document.write("Pname is:"+this.Pname)
+                document.write("<hr>")
+                document.write("Price is:"+this.Price)
+                document.write("<hr>")
+                document.write("Company is:"+this.Company)
+            }
+        }
+       var i1  = new Product_Details()
+       i1.m1()
+      
+    </script>    
+</body>
+</html>
+
+
+Working on static method:
+========================
+JavaScript supports static method.It can be represent as using static keyword
+followed by method name.Static method can be accessed using class_name.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        class I_HUB 
+        {
+            static m1()
+            {
+                return "This is Static method"
+            }
+        }
+        var i1 = new I_HUB()
+        document.write(I_HUB.m1())
+    
+      
+    </script>
+
+
+    
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        class I_HUB 
+        {
+            static m1()
+            {
+                return "This is Static method-1"
+            }
+            static m2()
+            {
+                return "This is Static method-2"
+            }
+            static m3()
+            {
+                return "This is Static method-3"
+            }
+        }
+        var i1 = new I_HUB()
+        document.write(I_HUB.m1()+"<br>")
+        document.write(I_HUB.m2()+"<br>")
+        document.write(I_HUB.m3()+"<br>")
+    </script> 
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        class I_HUB 
+        {
+            static m1()
+            {
+                return "This is Static method-1"
+            }
+            static m1()
+            {
+                return "This is Static method-2"
+            }
+            static m1()
+            {
+                return "This is Static method-3"
+            }
+        }
+        var i1 = new I_HUB()
+        document.write(I_HUB.m1()+"<br>")
+       
+    </script> 
+</body>
+</html>
+
+
+Yes we can access static method inside the constuctor using class_name and
+this.constuctor.our static method name
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        class I_HUB 
+        {
+            constructor()
+            {
+                document.write(this.constructor.m1()+"<br>")
+                document.write(I_HUB.m1())
+
+            }
+            static m1()
+            {
+                return "This is Static method-1"
+            }
+         
+            
+        }
+        var i1 = new I_HUB()
+      
+        
+       
+    </script> 
+</body>
+</html>
+
+Yes we can access static method inside the non static method using 
+class name.
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+
+    <script>
+        class I_HUB 
+        {
+        
+            static m1()
+            {
+                return "This is Static method-1"
+            }
+            m2() 
+            {
+                document.write(I_HUB.m1())
+            }
+         
+            
+        }
+        var i1 = new I_HUB()
+        i1.m2()
+      
+        
+       
+    </script> 
+</body>
+</html>
+
+
+Inheritance in JavaScript:
+=========================
+->Single Inheritance 
+->Multilevel Inheritance 
+->Hirechical inheritance
+
+class I_HUB1 
+{
+   ---
+}
+class IHUB2 extends IHUB1
+{
+ ----
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

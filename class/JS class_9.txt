@@ -1,0 +1,303 @@
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>DOM in JAVASCRIPT</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <fieldset>
+        <legend>DOM</legend>
+        <center>
+            <table border="2">
+                <tr>
+                    <td><label for="">Number_1</label></td>
+                    <td><input type="text" placeholder="enter the number_1" id="A" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td><label for="">Number_2</label></td>
+                    <td><input type="text" placeholder="enter the number_2" id="B" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td><label for="">Result</label></td>
+                    <td><input type="text" placeholder="result_set" id="C" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="ADD" onclick="Test_Case1()"></td>
+                </tr>
+            </table>
+        </center>
+    </fieldset>
+
+    <script>
+        function Test_Case1()
+        {
+            var number_1=document.getElementById("A").value 
+            var number_2=document.getElementById("B").value 
+            var res1=number_1+number_2 
+            document.getElementById("C").value=res1
+        }
+    </script>
+
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>DOM in JAVASCRIPT</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <fieldset>
+        <legend>DOM</legend>
+        <center>
+            <table border="2">
+                <tr>
+                    <td><label for="">Number_1</label></td>
+                    <td><input type="text" placeholder="enter the number_1" id="A" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td><label for="">Number_2</label></td>
+                    <td><input type="text" placeholder="enter the number_2" id="B" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td><label for="">Result</label></td>
+                    <td><input type="text" placeholder="result_set" id="C" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="ADD" onclick="Test_Case1()">
+                    
+                    
+                    </td>
+                </tr>
+            </table>
+        </center>
+    </fieldset>
+
+    <script>
+        function Test_Case1()
+        {
+            var number_1=Number(document.getElementById("A").value)
+            var number_2=Number(document.getElementById("B").value)
+            var res1=number_1+number_2 
+            document.getElementById("C").value=res1
+        }
+    </script>
+
+</body>
+</html>
+
+
+Clientside validation:
+=====================
+JavaScript supports client_side validation.It is process or methodlogy to provide the
+intimation to end_user wheather end_user entering the proper details or not.
+
+
+Simple client_side validaion:
+===========================
+
+Ex1:
+===
+                </tr>
+                <tr>
+                    <td><label for="">Password</label></td>
+                    <td><input type="password" placeholder="password" id="B" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="LOGIN" onclick="Test_Case1()"></td>
+                </tr>
+            </form>
+            </table>
+    
+        </center>
+    </fieldset>
+
+    <script>
+        function Test_Case1()
+        {
+            var username=document.getElementById("A").value 
+            var password=document.getElementById("B").value 
+            if(username==""||username==null)
+            {
+                window.alert("Dear customer please enter the username")
+            }
+            else if(password==""||password==null)
+            {
+                window.alert("Dear customer please enter the password")
+            }
+        }
+  
+    </script>
+
+</body>
+</html>
+
+onsubmit():
+==========
+It is a event in JavaScript.The main objective of onsubmit() event is perform compelete
+form validation.onsubmit() event will be return in inside form.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB LOGIN</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <fieldset>
+        <legend>DOM</legend>
+        <center>
+            <table border="3">
+                <form action="" onsubmit="return Test_Case1()" method="post">
+                <tr>
+                    <td><label for="">User_Name</label></td>
+                    <td><input type="text" placeholder="user_name" id="A" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td><label for="">Password</label></td>
+                    <td><input type="password" placeholder="password" id="B" autocomplete="off"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="LOGIN"></td>
+                </tr>
+            </form>
+            </table>
+    
+        </center>
+    </fieldset>
+
+    <script>
+        function Test_Case1()
+        {
+            var username=document.getElementById("A").value 
+            var password=document.getElementById("B").value 
+            if(username==""||username==null)
+            {
+                window.alert("Dear customer please enter the username")
+                return false
+            }
+            else if(password==""||password==null)
+            {
+                window.alert("Dear customer please enter the password")
+                return false
+            }
+        }
+  
+    </script>
+
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <style>
+        span 
+        {
+            color:brown;
+        }
+    </style>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB LOGIN</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <fieldset>
+        <legend>DOM</legend>
+        <center>
+            <table border="3">
+                <form action="" onsubmit="return Test_Case1()" method="post">
+                <tr>
+                    <td><label for="">User_Name</label></td>
+                    <td><input type="text" placeholder="user_name" id="A" autocomplete="off"></td>
+                    <td><span id="AAA"></span></td>
+                </tr>
+                <tr>
+                    <td><label for="">Password</label></td>
+                    <td><input type="password" placeholder="password" id="B" autocomplete="off"></td>
+                    <td><span id="BBB"></span></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="LOGIN"></td>
+                </tr>
+            </form>
+            </table>
+    
+        </center>
+    </fieldset>
+
+    <script>
+        function Test_Case1()
+        {
+            var username=document.getElementById("A").value 
+            var password=document.getElementById("B").value 
+          if(username==""||username==null)
+          {
+            window.alert('***User_Name is required****')
+            document.getElementById('AAA').innerHTML="***username is required***"
+            return false
+          }
+          else if(password==""||password==null)
+          {
+            window.alert("***Password is required***")
+            document.getElementById("BBB").innerHTML="***password is required***"
+            return false
+          }
+        }
+  
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+

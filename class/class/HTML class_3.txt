@@ -1,0 +1,792 @@
+Working on Heading tags:
+======================
+HTML & HTML5 supports heading tags.The main objective of heading to 
+is apply the heading tags as per the application reqn.In HTML & HTML5
+there are six different with font.All are paired tag.
+
+
+Tim Berners Lee introduced HTML in 1980.
+
+<h1></h1>
+---
+<h6></h6>
+
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link rel="icon" href="C:\Users\HP\Desktop\HTML/neo.png" sizes="21*21">
+</head>
+<body>
+    <h1>Heading one</h1>
+    <h2>Heading two</h2>
+    <h3>Heading three</h3>
+    <h4>Heading four</h4>
+    <h5>Heading five</h5>
+    <h6>Heading six</h6>
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <center>
+    <h1>Heading one</h1>
+    <hr>
+    <h2>Heading two</h2>
+    <hr>
+    <h3>Heading three</h3>
+    <hr>
+    <h4>Heading four</h4>
+    <hr>
+    <h5>Heading five</h5>
+    <hr>
+ 
+    </center>
+    
+</body>
+</html>
+
+
+Working on marquee tag:
+======================
+HTML & HTML5 supports marquee tag.The main objective of marquee tag is perform
+simple animantion on the web page.
+
+<marquee direction=""></marquee>
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+   
+        <marquee behavior="" direction="">
+    <h1>Heading one</h1>
+    </marquee>
+    <hr>
+    <h2>Heading two</h2>
+    <hr>
+    <marquee behavior="" direction="up">
+    <h3>Heading three</h3>
+</marquee>
+    <hr>
+    <h4>Heading four</h4>
+    <hr>
+    <marquee behavior="" direction="down">
+    <h5>Heading five</h5>
+    </marquee>
+    <hr>
+ 
+ 
+    
+</body>
+</html>
+
+Formatted tags:
+==============
+HTML & HTML5 supports formatted tags.All are paired tag.The main 
+objective of fomatted tags is for better look and fil of the web content.Following
+are the formatted tags
+
+-><b></b> --->It is used to bold the content
+-><i><i/> --->It is used to display the content in italic format
+-><mark></mark>-->It is used to highlight the content
+-><sup></sup>:It is used display the content in superscript format
+-><sub></sub>:It is used to display the content in subscript format
+-><tt></tt>:It is used to display the constent in monospace format
+-><ins></ins>:It is used to add the additional constent 
+-><small></small>:It is used to display content in smallest format
+-><big></big>:It is used to display the content in big format
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <center>
+   
+    <h1><b>Heading one</b></h1>
+    <hr>
+    <h2><i>Heading two</i></h2>
+    <hr>
+    <h3><mark><tt>Heading three</tt></mark></h3>
+    <hr>
+    <h4>Heading <sup>four</sup></h4>
+    <hr>
+    <h5>Heading <sub>five</sub><ins>it is insert paired tag</ins></h5>
+    <hr>
+    </center>
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+
+    <p><big>IHUB</big>is a Software training <small>institute</small>...</p>
+
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+
+    <span>It is IHUB</span>
+    <br>
+    <span>It is Software trianing institute</span>
+
+</body>
+</html>
+
+
+Working achor tag:
+=================
+HTML & HTML5 supports anchor tag.The main objective of anchor tag is navigate from 
+our web application to another wep application.It is used to navigate from one web
+page to another web page with in our web application.
+
+<a href=""></a>
+
+
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+   <center>
+    <h1><tt>WELOME TO IHUB FOR REACT_NATIVE DEVELOPERS</tt></h1>
+   </center>
+   <hr>
+   <br>
+   <hr>
+   <center>
+    <a href="http://www.linkedin.com">Linked_In</a>|
+    <a href="http://www.indeed.com">Indeed</a>|
+    <a href="http://www.monster.com">Monster</a>|
+
+   </center>
+   <hr>
+
+   
+</body>
+</html>
+
+index1.html
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+   <center>
+    <h1><tt>WELOME TO IHUB_STORE APP</tt></h1>
+   </center>
+   <hr>
+   <br>
+   <hr>
+   <center>
+    <a href="home.html">HOME</a>|
+    <a href="about.html">ABOUT US</a>|
+    <a href="service.html">SERVICES</a>|
+    <a href="client.html">CLIENTS</a>|
+    <a href="contact.html">CONTACT</a>|
+
+   </center>
+   <hr>
+
+   
+</body>
+</html>
+
+
+home.html:
+========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home_Page</title>
+    <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <h1><tt>Home_Page is under developement</tt></h1>
+    
+</body>
+</html>
+
+
+about.html
+==========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About_Page</title>
+    <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <h1><tt>About Page is under developement</tt></h1>
+</body>
+</html>
+
+
+service.html
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service_Page</title>
+    <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <h1><tt>Service page is under developement</tt></h1>
+</body>
+</html>
+
+
+client.html
+===========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client_Page</title>
+    <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <h1><tt>Cleint  page is under development</tt></h1>
+    
+</body>
+</html>
+
+
+contact.html:
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact_Page</title>
+    <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <h1><tt>Contact page is under development</tt></h1>
+    
+</body>
+</html>
+
+Ex 2
+----------
+test7.html
+-----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcus Infotech</title>
+    <link rel="icon" href="C:\Users\gulsh\OneDrive\Desktop\arcus1.png" sizes="16*16">
+</head>
+<body>
+    <h1>ARCUS INFOTECH</h1>
+    <a href="home.html">HOME</a>
+    <br>
+    <a href="aboutus.html">ABOUT US</a><br>
+    <a href="careers.html">CAREERS</a><br>
+    <a href="address.html">ADDRESS</a><br>
+    <a href="Feedback.html">FEEDBACK</a>
+
+</body>
+</html>
+
+Aboutus.html
+--------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Arcus Infotech operational since 2004</h1>
+    <a href="https://arcusinfotech.com/software-testing-course-in-chennai/">Arcus Page</a>
+</body>
+</html>
+
+home.html
+-----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to Arcus Infotech</h1>
+    <p><h2></h2>Courses provided in Arcus Infotech are</h2></p>
+    <b>TESTING</b>
+    <b>JAVA</b>
+    <b>PYTHON</b>
+    <b>REACT</b>
+</body>
+</html>
+
+careers.html
+-------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Careers </h1>
+    <p>Javascript Javascript is a static language.</p><br>
+    <p>Python is a Dynamic Language</p><br>
+    <p>SQL is Database</p>
+</body>
+</html>
+
+Address.html
+-------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Address of Arcus Infotech</h1>
+    <b>Hyderabad</b><br>
+    <b>Bangalore</b><br>
+    <b>Chennai</b>
+</body>
+</html>
+
+Feedback.html
+--------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><fieldset><legend>Feedback Form
+    
+</legend>
+<input type="text" name="" id="">
+    <input type="submit" name="" id=""></fieldset>
+</body>
+</html>
+
+
+
+Working with image tag:
+======================
+HTML & HTML5 supports image tag.The main objective of image tag is put the images 
+on the web.
+<img src="" width="" height="" alt="" />
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+   <center>
+    <h1><tt>WELOME TO IHUB APP STORE</tt></h1>
+   </center>
+   <hr>
+   <br>
+   <hr>
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">
+
+   <hr>
+   <br>
+   <hr>
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">
+
+   <hr>
+   <br>
+   <hr>
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">
+
+   <hr>
+
+   <br>
+   <hr>
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">
+
+   <hr>
+   <br>
+   <hr>
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">
+
+   <hr>
+   <br>
+   <hr>
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">&nbsp;&nbsp;
+   <img src="ihub.png" alt="In_Valid path" height="150" width="150">
+
+   <hr>
+
+   
+</body>
+</html>
+
+https://ihubtalent.com/
+https://qualitythought.in/
+https://ramanasoft.com/
+
+
+Ex2:
+====
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+ 
+    <h1><tt>WELCOME TO IHUB SERVICES</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+    
+        <a href="https://ihubtalent.com/"><img src="ihub.png" alt="invalid path" height="50" width="50"></a>&nbsp;&nbsp;
+        <a href="https://qualitythought.in/"><img src="ihub3.png" alt="invalid path" height="50" width="50"></a>&nbsp;&nbsp;
+        <a href="https://ramanasoft.com//"><img src="ihub4.png" alt="invalid path" height="50" width="50"></a>
+
+    </center>
+    <hr>
+   
+</body>
+</html>
+
+
+Ex3
+---------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="C:\Users\gulsh\OneDrive\Desktop\laptop.png" alt="" height="200" width="200">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="C:\Users\gulsh\OneDrive\Desktop\mobile2.png" alt="" height="150" width="150">
+    <img src="C:\Users\gulsh\OneDrive\Desktop\laptop.png" alt="" height="200" width="200">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="C:\Users\gulsh\OneDrive\Desktop\mobile2.png" alt="" height="150" width="150">
+    <img src="C:\Users\gulsh\OneDrive\Desktop\laptop.png" alt="" height="200" width="200">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="C:\Users\gulsh\OneDrive\Desktop\mobile2.png" alt="" height="150" width="150">
+    <img src="" alt="Image not found">
+    
+</body>
+</html>
+
+Comments in HTML
+------------------
+Comments in HTML are used to either hide the code or writing the important note in the code so that we can understand the code even after long time when we read the code.
+
+How to do comments in code?
+----------------------------
+TASK: In this exercise you will build the order form for an online shop.
+Please implement the following forms entry fields:
+
+Name
+
+Surname
+
+Address
+
+E-Mail
+
+Coupon
+
+Submit input field
+
+
+Press Shift + # for single line comment
+Press Control + ? for multiline comment 
+
+
+ In this exercise you will extend the order form for the previously defined online shop.
+Please implement the following forms:
+
+Name
+
+Surname
+
+Address
+
+E-Mail
+
+Coupon
+
+Create Account (Yes or No). Please use radioboxes for this. Make sure that you cannot select both at the same time!
+
+Order Experience (1-5). Please use a select box for this
+
+Comments.
+
+
+
+Don't forget the submit button. As usual, please also create the HTML header.
+
+List tags in HTML & HTML5:
+==========================
+HTML & HTML5 supports list tags.The main objective of list tags is the 
+content on the web in list format.It is used to create drop menus in header
+navigations.list tags are divided into two types
+
+->Order list
+->Unorder list
+
+->Order list:
+============
+<ol>
+<li></li>
+---
+---
+<li></li>
+</ol>
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+        <h1><tt>=====WELCOME TO IHUB FOR IT COURSES====</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <ol>
+        <li>Full Stack Python development</li>
+        <li>Full Stack Java development</li>
+        <li>Angular with TypeScript</li>
+        <li>ReactJs & React_Native with JavaScript</li>
+        <li>Python with automation</li>
+        <li>Python with selenium</li>
+        <li>Full Stack DOT_NET development</li>
+        <li>Manual Testing</li>
+
+    </ol>
+    <hr>
+
+   
+</body>
+</html>
+
+->Unorder list:
+==============
+<ul>
+<li>---</li>
+<li>----</li>
+<ul>
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+        <h1><tt>=====WELCOME TO IHUB FOR IT COURSES====</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <ul>
+        <li>Full Stack Python development</li>
+        <li>Full Stack Java development</li>
+        <li>Angular with TypeScript</li>
+        <li>ReactJs & React_Native with JavaScript</li>
+        <li>Python with automation</li>
+        <li>Python with selenium</li>
+        <li>Full Stack DOT_NET development</li>
+        <li>Manual Testing</li>
+
+    </ul>
+    <hr>
+
+   
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+        <h1><tt>=====WELCOME TO IHUB FOR IT COURSES====</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <ol>
+        <li>Full Stack Python development
+
+            <ul>
+                <li>Core Python</li>
+                <li>Advance Python</li>
+                <li>FrontEnd technologies</li>
+                <li>Django</li>
+                <li>Flask_Rest_Ful</li>
+                <li>FastAPI</li>
+            </ul>
+        </li>
+        <li>Full Stack Java development
+            <ul>
+                <li>Core Java</li>
+                <li>Advance Java</li>
+                <li>Spring</li>
+                <li>Spring Boot</li>
+            </ul>
+
+
+        </li>
+        <li>Angular with TypeScript</li>
+        <li>ReactJs & React_Native with JavaScript</li>
+        <li>Python with automation</li>
+        <li>Python with selenium</li>
+        <li>Full Stack DOT_NET development</li>
+        <li>Manual Testing</li>
+
+    </ol>
+    <hr>
+
+   
+</body>
+</html>
+

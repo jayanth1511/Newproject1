@@ -1,0 +1,222 @@
+<div></div>
+===========
+It is a paired tag.The main objective of div tag is create a block or section
+on the web page.
+
+HTML5 semantic tags:
+===================
+HTML5 supports semantic tags.The main objective of semantic tags is create the
+page layouts as per the application requirement.
+Following are the HTML5 semantic tags.
+
+-><header></header>:It is used to create the Header section
+-><footer></footer>:It is used to create the footer section
+-><section></section>:It is used to create particular section
+-><nav></nav>:It is used to create navigation list inside the header tag
+-><figure></figure>:It is used to create image gallery 
+-><figcaption></figcaption>:It is used to provide the name to the 
+image.
+-><audio></audio>:It is used to put audio content on the web page
+-><video></video>:It is used to put video content on the web page
+-><svg></svg>:It is used to put graphics on the web page
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+</head>
+<body>
+    <hr>
+    <header>Header compoent</header>
+    <hr>
+    <br>
+    <hr>
+    <section>Block A</section>
+    <hr>
+    <br>
+    <hr>
+    <footer>Footer component</footer>
+    <hr>
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+</head>
+<body>
+<header>
+    <hr>
+    header compoent
+    <nav>
+        <ul>
+            <li><a href="">HOME</a></li>
+            <li><a href="">ABOUT</a></li>
+            <li><a href="">SERVICES</a></li>
+            <li><a href="">CLIENTS</a></li>
+            <li><a href="">CONTACT</a></li>
+        </ul>
+    </nav>
+    <hr>
+</header>
+    
+</body>
+</html>
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+</head>
+<body>
+    <hr>
+    <h1><tt>HTML5 Images</tt></h1>
+    <hr>
+    <br>
+    <figure>
+        <img src="ihub2.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub2.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub2.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub2.png" alt="In_Valid path" height="100" width="100">
+    </figure>
+    <hr>
+    <figure>
+        <img src="ihub.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub.png" alt="In_Valid path" height="100" width="100">
+    </figure>
+    <hr>
+    <figure>
+        <img src="ihub3.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub3.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub3.png" alt="In_Valid path" height="100" width="100">
+        <img src="ihub3.png" alt="In_Valid path" height="100" width="100">
+    </figure>
+
+
+    
+    
+</body>
+</html>
+
+
+Ex4:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+</head>
+<body>
+    <hr>
+    <h1><tt>HTML5 Images</tt></h1>
+    <hr>
+    <br>
+    <figure>
+        <img src="ihub.png" alt="In_Vlaid Path" height="100" width="100">
+        <figcaption>ARCUS</figcaption>
+        <img src="arcus.png" alt="In_Vlaid Path" height="100" width="100">
+        <figcaption>ARCUS Infotech</figcaption>
+        <img src="arcus.png" alt="In_Vlaid Path" height="100" width="100">
+        <figcaption>Arcus</figcaption>
+    </figure>   
+</body>
+</html>
+
+
+Ex5:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+</head>
+<body>
+    <hr>
+    <h1><tt>Working audio tag</tt></h1>
+    <hr>
+    <br>
+    <hr>
+    <audio controls>
+      <source src="" type="audio/mp3" width="300" height="300">
+    </audio>
+    <hr>
+    <br>
+    <h1><tt>Working video tag</tt></h1>
+    <hr>
+    <br>
+    <hr>
+    <video controls>
+      <source src="" type="video/mp4" width="300" height="300">
+    </video>
+    <hr>   
+</body>
+</html>
+
+<svg></svg>:
+=============
+HTML5 supports svg tag.It is a paired tag.SVG stands for scable vector graphics.The main 
+objective of svg tag is put graphics on web page
+
+->circle
+->rect
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML_5</title>
+</head>
+<body>
+    <svg width="800" height="400">
+        <circle cx="50" cy="50" r="50" stroke="black" stroke-width="5" fill="red">
+    </svg>
+
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML_5</title>
+</head>
+<body>
+    <svg width="800" height="400">
+        <rect width="200" height="200" stroke="red" stroke-width="5" fill="black">
+    </svg>
+
+    
+</body>
+</html>
+

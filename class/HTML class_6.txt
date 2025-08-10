@@ -1,0 +1,341 @@
+ <input type="image" src="/arcus.png">
+==========================================
+Note-
+--------
+We can insert image with the help of input type='image' src='/imagelocation'>
+
+
+
+
+input=time
+==========
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <fieldset>
+        <legend>Form_Component</legend>
+        <center>
+            <form action="#" method="post">
+                <input type="time">
+            </form>
+        </center>
+    </fieldset>
+</body>
+</html>
+
+input="range"
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <fieldset>
+        <legend>Form_Component</legend>
+        <center>
+            <form action="#" method="post">
+                <input type="range">
+            </form>
+        </center>
+    </fieldset>
+</body>
+</html>
+
+<input type="datetime-local" name="" id="">
+==============================================
+It will give day,month,year & current time.
+
+input="color"
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <fieldset>
+        <legend>Form_Component</legend>
+        <center>
+            <form action="#" method="post">
+                <input type="color">
+            </form>
+        </center>
+    </fieldset>
+</body>
+</html>
+
+Regular Expression or Regex
+================================
+title="Ex1:Rahul"
+pattern=[A-Z]{1}[a-z]{4}
+
+Rahul@gmail.com
+
+pattern=[A-Z]{1}[a-z]{4}[@]{1}[a-z]{5}[.]{1}[a-z]{3}
+
+Rahul_123
+
+pattern=[A-Z]{1}[a-z]*[_]{1}[0-9]{3}
+
+7766554433
+
+pattern=[0-9]\d{10}
+
+
+Developing the complete registration form with HTML & HTML5 validation with required and pattern:
+=================================================================================================
+
+
+First_Name=Rahul ---->[A-Z]{1}[a-z]*
+Last_Name=Sharma --->[A-Z]{1}[a-z]*
+User_Name:Rahul_123 ---->[A-Z]{1}[a-z]*[_]{1}[0-9]{3}
+Password --->RA_12345 ---->[A-Z]{2}[_]{1}[0-9]{5}
+Confirm password --->RA_12345 --->[A-Z]{2}[_]{1}[0-9]{5}
+Mobile_Number ---->9090123123 ---->[6-9]\d{9}
+Email ---->rahul@gmail.com ---->\w[A-Za-z0-9._]*@gmail[.]com
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB REGISTRATION</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <fieldset>
+        <legend>IHUB_Registration_Form</legend>
+        <center>
+            <table border="3">
+                <form action="" method="post">
+                    <tr>
+                        <td><label for="">First_Name</label></td>
+                        <td><input type="text" placeholder="First_name" required  title="Ex1:Rahul" pattern="[A-Z]{1}[a-z]*" autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Last_Name</label></td>
+                        <td><input type="text" placeholder="Last_name"  required title="Ex1:Sharma" pattern="[A-Z]{1}[a-z]*" autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">User_Name</label></td>
+                        <td><input type="text" placeholder="User_Name" required title="Ex1:Rahul_123" pattern="[A-Z]{1}[a-z]*[_]{1}[0-9]{3}" autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Password_1</label></td>
+                        <td><input type="password" placeholder="Password_1" required title="Ex1:RA_12345" pattern="[A-Z]{2}[_]{1}[0-9]{5}" autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Password_2</label></td>
+                        <td><input type="password" placeholder="Password_2" required title="Ex1:RA_12345" pattern="[A-Z]{2}[_]{1}[0-9]{5}" autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Mobile_Number</label></td>
+                        <td><input type="tel" placeholder="Mobile_Number" required title="Ex1:909012313" pattern="[6-9]\d{9}" autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Email</label></td>
+                        <td><input type="email" placeholder="Email_Address" required title="Ex1:abc@gmail.com" pattern="\w[A-Za-z0-9._]*@gmail[.]com" autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Date</label></td>
+                        <td><input type="date" placeholder="Current_Date" required autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Time</label></td>
+                        <td><input type="time" placeholder="Current_Time" required autocomplete="off"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Gender</label></td>
+                        <td><input type="radio" name="gender" value="male"><label for="">Male</label>
+                            <input type="radio" name="gender" value="female"><label for="">Female</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Languages</label></td>
+                        <td><input type="checkbox"><label for="">English</label>
+
+                            <input type="checkbox"><label for="">Telugu</label>
+                            <input type="checkbox"><label for="">Hindi</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>CITY_STATE_COUNTRY</td>
+                        <td>
+                            <select name="" id="">
+                                <option value="">--CITY--</option>
+                                <option value="">Hyderabad</option>
+                                <option value="">Mumbai</option>
+                                <option value="">Chennai</option>
+                                <option value="">Delhi</option>
+                            </select>
+                            <select name="" id="">
+                                <option value="">--STATE--</option>
+                                <option value="">TS</option>
+                                <option value="">MH</option>
+                                <option value="">TN</option>
+                                <option value="">Delhi</option>
+                            </select>
+                            <select name="" id="">
+                                <option value="">--Country--</option>
+                                <option value="">India</option>
+                                <option value="">USA</option>
+                                <option value="">UK</option>
+                                <option value="">Canada</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="">Feedback</label></td>
+                        <td><textarea name="" id="" cols="30" rows="10" placeholder="comment here"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><input type="submit" value="IHUB_REGISTER">
+                            <input type="reset" value="IHUB_RESET">
+                        </td>
+                    </tr>
+                </form>
+
+            </table>
+        </center>
+    </fieldset>
+ 
+</body>
+</html>
+
+
+User_Name:A$_abc123 ---->Regex object --->[A-Z]{1}[$]{1}[_]{1}[a-z]{3}[0-9]{3}
+Password:_@12345 ---->regex object ---->[_]{1}[@]{1}[0-9]{5}
+
+LOGIN PAGE ARCUS INFOTECH
+=============================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCUS_INFOTECH</title>
+</head>
+<body background="">
+    <center><h1>Welcome to Arcus Infotech</center></h1>
+
+    <!-- <fieldset>
+        <legend>ARCUS_LOGIN_PAGE</legend>
+        <form action="backend.py">
+            <label for="">Username:</label>
+            <input type="text" placeholder="username" title="Rahul.12345" required pattern="[A-Z]{1}[a-z]{4}[.]{1}[0-9]{5}" autocomplete="off"><br>
+            <label for="">Password:</label>
+            <input type="text" placeholder="password"  title="Rahul_12345" pattern="[A-Z]{1}[a-z]{4}[_]{1}[0-9]{5}" required autocomplete="off"><br>
+            <input type="submit" value="LOGIN"><br><br>
+            <input type="reset" value="RESET">
+            <input type="radio"> -->
+            
+<!--             
+        </form>
+    </form>
+    </fieldset> -->
+    
+<fieldset>
+    <legend>Arcus_Login_Page</legend>
+    <form action="" method="post">
+        <label for="">Username:</label><input type="text" title="Rahul@12345"pattern="[A-Z]{1}[a-z]{4}[@]{1}[0-9]{5}" required placeholder="username" ><br><br>
+        <label for="">Password:</label><input type="text" password="Rahul_12345"  pattern="[A-Z]{1}[a-z]*[_]{1}[0-9]{5}"   placeholder="password" required>
+        <input type="image" src="/arcus.png"><br><br>
+        <label for="">Gender:</label><input type="radio" name="sex"  value="Gender"><label for="">Male</label>
+        <input type="radio" name="sex" id="" value="Gender"><label for="">Female</label>
+        <input type="submit" name="" id="" value="Submit"><br><br>
+        <label for="">Technologies</label><input type="checkbox" name="Technologies" value="JAVA"><label for="">JAVA</label>
+        <input type="checkbox" name="Technologies" value="PYTHON"><label for="">PYTHON</label>
+        <input type="checkbox" name="Technologies" id="" value="TESTING"><label for="">TESTING</label>
+        <input type="checkbox"name="Technologies" value="FRONT_END"> <label for="">FRONT_END</label><br><br>   
+        <input type="time" name="" id="">
+        <input type="range">
+        <input type="color">
+        <input type="datetime-local" name="" id="">
+        
+        <label for="">City:</label>
+        <select name="" id="">
+            <option value="">-----CITY-----</option>
+            <option value="">Pune</option>
+            <option value="">Hyderabad</option>
+            <option value="">Chennai</option>
+            <option value="">Vijaywada</option>  
+
+            </select>
+            <label for="">States:</label>
+            <select name="" id="">
+                <option value="">-----STATE-------</option>
+                <option value="">Maharastra</option>
+                <option value="">Telangana</option>
+                <option value="">Tamil Nadu</option>
+                <option value="">Andhra Pradesh</option>
+            </select><br><br>
+            <label for="">Comments:</label><textarea name="" id="" cols="20" rows="20" placeholder="YOUR FEEDBACK"></textarea>
+    </form>
+</fieldset>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+ title="Ex1:Rahul_123" pattern="[A-Z]{1}[a-z]*[_]{1}[0-9]{3}
+
+[A-Z]{1}[a-z]{4}[_]{1}[0-9]{3}
+
+R_12345
+[A-Z]{1}[_]{1}[0-9]{5}
+
+
+
+
+
+
+
+
+
+
+
+

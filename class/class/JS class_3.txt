@@ -1,0 +1,713 @@
+An array data type:
+===================
+JavaScript supports an array data type which can hold both homogenious
+and hetrogenious data or information.In JavaScript we can create an array 
+in following format.
+
+->Using an array literal 
+->Using an instance of an array
+->Using array constructor
+
+
+->Using an array literal 
+========================
+Ex1:
+----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Product_Info=[1001,"Mobile",29000,"Samsung"]
+        document.write("Product_Details are:"+Product_Info)
+        window.alert("Product_Details:"+Product_Info)
+
+     
+    
+
+    </script>
+
+    
+</body>
+</html>
+
+assignment write a code to know the diff between an array constructor & object constructor
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript At IHUB</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Product_Info=[1001,1002,1003,1004]
+        document.write("Product_Details are:"+Product_Info)
+        window.alert("Product_Details:"+Product_Info)
+
+     
+    
+
+    </script>
+
+    
+</body>
+</html>
+
+
+Using an instance of an array:
+============================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Using an instance of array</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Product_Info=new Array()
+        Product_Info[0]=1001
+        Product_Info[1]="Mobile"
+        Product_Info[2]=31000 
+        Product_Info[3]="Samsung"
+        console.log(Product_Info)
+        console.log(Product_Info[0])
+        console.log(Product_Info[1])
+        console.log(Product_Info[2])
+    </script>  
+</body>
+</html>
+
+
+Using an array constructor:
+===========================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Using an array constructor</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Product_Info=new Array(1001,"Mobile",31000,"Samsung")
+        console.log(Product_Info)
+        document.write(Product_Info)
+      
+
+
+    </script>
+
+    
+</body>
+</html>
+
+->push()
+->pop()
+
+->push():
+========
+It is a method in JavaScript.The main objective of push() to add
+one or more than one value.
+
+
+->pop():
+=======
+It is a used to remove the last elements from an array
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Using an array constructor</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Employee_Details=[]
+        Employee_Details.push(1001,"Rahul Sharma",27000,"IHUB")
+        document.write(Employee_Details)
+        document.write("<hr>")
+        Employee_Details.pop()
+        document.write(Employee_Details)
+        document.write("<hr>")
+        Employee_Details.pop()
+        document.write(Employee_Details)
+        document.write("<hr>")
+        Employee_Details.pop()
+        document.write(Employee_Details)
+        document.write("<hr>")
+        Employee_Details.pop()
+        document.write(Employee_Details)
+     
+
+
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Using an array constructor</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Employee_Details=[]
+        Employee_Details.push(1001,"Rahul Sharma",27000,"IHUB")
+        document.write(Employee_Details)
+        document.write("<hr>")
+        Employee_Details.pop(3)
+        document.write(Employee_Details)
+     
+
+
+    </script>
+
+    
+</body>
+</html>
+
+
+An object data type(JSON):
+=========================
+JavaScript supports an object data type.In JavaScript we can create an object
+data type in following ways
+
+
+->Using an object literal
+->Using an isntance of an object
+->Using an object constructor
+
+
+Ex:{
+  "name":value,
+  "age":value,
+
+}
+
+->Using an object literal:
+==========================
+Ex1:
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Using an array constructor</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Employee_Details=[]
+        Employee_Details.push(1001,"Rahul Sharma",27000,"IHUB")
+        document.write(Employee_Details)
+        document.write("<hr>")
+        Employee_Details.pop(3)
+        document.write(Employee_Details)
+     
+
+
+    </script>
+
+    
+</body>
+</html>
+
+->Using an isntance of an object:
+=================================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Employees = new Object()
+        Employees.Eid=1001 
+        Employees.Ename="Atul Kumar"
+        Employees.Esal=29000 
+        Employees.Design="JavaScript Developer"
+        Employees.Company="ATS"
+
+        console.log(Employees.Eid)
+        console.log(Employees.Ename)
+        console.log(Employees.Esal)
+        console.log(Employees.Design)
+        console.log(Employees.Company)
+    </script>
+
+    
+</body>
+</html>
+
+
+->Using object constructor:
+==========================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Employees(First_Name,Last_Name)
+        {
+            this.First_Name="Rahul"
+            this.Last_Name="Sharma"
+        }
+       var E1 = new Employees()
+       console.log("First_Name is:"+E1.First_Name)
+       console.log("Last_Name is:"+E1.Last_Name)
+
+    </script>
+</body>
+</html>
+
+
+JavaScript can be used as functional Scripting as well:
+======================================================
+
+function Function_Name()
+{
+---
+}
+Function_Name()
+Function_Name()
+Function_Name()
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Test_Case1()
+        {
+            window.alert('Welcome to functions in JS')
+            console.log("Welcome to functions in JS")
+        }
+        Test_Case1()
+        Test_Case1()
+   
+    </script>
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Test_Case1(Eid,Ename,Esal,Design,Company)
+        {
+             console.log("Eid is:"+Eid)
+             console.log("Ename is:"+Ename)
+             console.log("Esal is:"+Esal)
+             console.log("Design is:"+Design)
+             console.log("Company is:"+Company)
+        }
+        Test_Case1(1001,"Rahul",34000,"DAD","ATS")
+     
+    </script>
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Test_Case1(Eid=1001,Ename,Esal,Design,Company)
+        {
+             console.log("Eid is:"+Eid)
+             console.log("Ename is:"+Ename)
+             console.log("Esal is:"+Esal)
+             console.log("Design is:"+Design)
+             console.log("Company is:"+Company)
+        }
+        Test_Case1("Rahul",34000,"DAD","ATS")
+     
+    </script>
+</body>
+</html
+ 
+In python we will
+
+Ex4:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Test_Case1(Eid=1001,Ename,Esal,Design,Company)
+        {
+             console.log("Eid is:"+Eid)
+             console.log("Ename is:"+Ename)
+             console.log("Esal is:"+Esal)
+             console.log("Design is:"+Design)
+             console.log("Company is:"+Company)
+        }
+        Test_Case1("Rahul",34000,"DAD","ATS")
+     
+    </script>
+</body>
+</html>
+
+
+Ex5:
+====
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Test_Case1(Ename,Esal,Design,Company,Eid=1001)
+        {
+             console.log("Eid is:"+Eid)
+             console.log("Ename is:"+Ename)
+             console.log("Esal is:"+Esal)
+             console.log("Design is:"+Design)
+             console.log("Company is:"+Company)
+        }
+        Test_Case1("Rahul",34000,"DAD","ATS")
+     
+    </script>
+</body>
+</html>
+
+
+Ex6:
+====
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Test_Case1()
+        {
+            document.write("Angular Engineer")
+            document.write("<hr>")
+            return "Wipro technologies"
+        }
+        Test_Case1()
+        Test_Case1()
+        Test_Case1()
+        Test_Case1()
+        document.write(Test_Case1())
+
+      
+     
+    </script>
+</body>
+</html>
+
+Output
+----------
+Angular Engineer
+Angular Engineer
+Angular Engineer
+Angular Engineer
+Angular Engineer
+Undefined
+
+
+Ex7:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Test_Case1()
+        {
+            document.write("Angular Engineer")
+            document.write("<hr>")
+        }
+        Test_Case1()
+        Test_Case1()
+        Test_Case1()
+        Test_Case1()
+        document.write(Test_Case1())
+
+      
+     
+    </script>
+</body>
+</html>
+
+
+OUTPUT:
+======
+Angular Engineer
+Angular Engineer
+Angular Engineer
+Angular Engineer
+Angular Engineer
+undefined
+
+
+Ex8:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        function Test_Case1(obj1,obj2,obj3)
+        {
+             return obj1+obj2*obj3
+        }
+        window.alert(Test_Case1(12,5,10))
+      
+
+      
+     
+    </script>
+</body>
+</html>
+
+Output is empty
+
+Rest Parameter(...): Note if we remove dots output will be 0.
+===================
+JavaScript script supports rest parameter.We can define or declare using ... followed
+by variable_name.The main objective of rest parameter is read one or more than 
+one number of arguments and perform the operations.
+
+
+function Function_Name(...ihub)
+{
+ ---
+}
+
+
+Ex1:
+==
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>An object data type in JavaScript</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+
+        function Test_Case1(...a)
+        {
+            S=0 
+            for(var i=0;i<a.length;i++)
+            {
+                S=S+a[i]
+            }
+            document.write("The sum of argument is:"+S)
+            document.write('<br>')
+        }
+      Test_Case1(10)
+      Test_Case1(10,20)
+      Test_Case1(10,20,30)
+
+      
+     
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

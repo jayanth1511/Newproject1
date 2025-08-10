@@ -1,0 +1,667 @@
+Working on form tag:
+====================
+HTML & HTML5 supports form tag.It is a paired tag which means combination 
+of an opening and closing tag.The main objective of form tag is collect data from 
+end_user and sends to the server.In HTML & HTML5 we can create following forms
+
+->Inline form 
+->Vertical form
+->Horizontal form
+
+Form tag has following form components:
+======================================
+
+Working with input tag:
+======================
+input tag is a form component.The main objective of input tag is read the end user
+data via text field
+
+<form action="" method="post/get">
+<input type="text">
+</form>
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+        <form action="" method="post">
+            <label for="">First_Name</label>
+            <input type="text" placeholder="First_Name" title="text_field">
+        </form>
+    </center>
+    <hr>
+
+        
+   
+</body>
+</html>
+
+
+Inline Form:
+===========
+
+User_Name:User12345 --->[A-Z]{1}[a-z]*[0-9]{5}
+Password:U_1234567---->[A-Z]{1}[_]{1}[0-9]{7}
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB_STUDENT LOGIN</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+    <form action="" method="post">
+        <label for="">UserName</label>
+        <input type="text" placeholder="enter the username" title="Ex1:User12345" required pattern="[A-Z]{1}[a-z]*[0-9]{5}" autocomplete="off">
+        <label for="">Password</label>
+        <input type="password" placeholder="enter the password" title="Ex1:U_1234567" pattern="[A-Z]{1}[_]{1}[0-9]{7}" required>
+        <input type="submit" value="IHUB_LOGIN">
+
+
+    </form>
+    </center>
+    <hr> 
+</body>
+</html>
+
+Rahul_12345
+[A-Z]{1}[a-z]{4}[_]{1}[0-9]{5}
+
+
+->Vertical form:
+================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB_STUDENT LOGIN</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+    <form action="" method="post">
+        <label for="">UserName</label>
+        <input type="text" placeholder="enter the username" title="Ex1:User12345" required pattern="[A-Z]{1}[a-z]*[0-9]{5}" autocomplete="off">
+        <br>
+        <br>
+        <label for="">Password</label>
+        <input type="password" placeholder="enter the password" title="Ex1:U_1234567" pattern="[A-Z]{1}[_]{1}[0-9]{7}" required>
+        <br>
+        <br>
+        <input type="submit" value="IHUB_LOGIN">
+
+
+    </form>
+    </center>
+    <hr>
+  
+
+        
+   
+</body>
+</html>
+
+
+->Horizontal form:
+================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB_STUDENT LOGIN</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+    <form action="" method="post">
+        <label for="">UserName</label>
+        <br>
+        <br>
+        <input type="text" placeholder="enter the username" title="Ex1:User12345" required pattern="[A-Z]{1}[a-z]*[0-9]{5}" autocomplete="off">
+       <br>
+       <br>
+        <label for="">Password</label>
+        <br>
+        <br>
+        <input type="password" placeholder="enter the password" title="Ex1:U_1234567" pattern="[A-Z]{1}[_]{1}[0-9]{7}" required>
+        <br>
+        <br>
+        <input type="submit" value="IHUB_LOGIN">
+
+
+    </form>
+    </center>
+    <hr> 
+</body>
+</html>
+
+
+Working with radion button:
+===========================
+<input type="radio">
+HTML & HTML5 supports radio button.The main objective of radio button is to 
+select only one option at time
+
+
+method=get
+=========
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB_STUDENT LOGIN</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Radio_Button</legend>
+            <center>
+                <form action="" method="get">
+                    <label for="">GENDER</label>
+                    <input type="radio" name="gender" value="female"><label for="">FEMALE</label>
+                    <input type="radio" name="gender" value="male"><label for="">MALE</label>
+                    <input type="submit" value="IHUB_VALIDATE">
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr> 
+</body>
+</html>
+
+
+method=post
+===========
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB_STUDENT LOGIN</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Radio_Button</legend>
+            <center>
+                <form action="" method="post">
+                    <label for="">GENDER</label>
+                    <input type="radio" name="gender" value="female"><label for="">FEMALE</label>
+                    <input type="radio" name="gender" value="male"><label for="">MALE</label>
+                    <input type="submit" value="IHUB_VALIDATE">
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr>  
+</body>
+</html>
+
+
+Working with checkbox:
+======================
+HTML & HTML5 supports checkbox.The main objective of checkbox is to select at one
+option at time.
+<input type="checkbox">
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB IT SERVICES</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Check_Box</legend>
+            <center>
+                <form action="" method="post">
+                    <label for="">Technologies</label>
+                    <input type="checkbox" name="technologies" value="javaScript"><label for="">JavaScript</label>
+                    <input type="checkbox" name="technologies" value="ReactJS"><label for="">ReactJS</label>
+                    <input type="checkbox" name="technologies" value="React_Native"><label for="">React_Native</label>
+                    <input type="submit" value="IHUB_VALIDATE">
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr>
+  
+
+        
+   
+</body>
+</html>
+
+Working with select tag:
+=======================
+HTML & HTML5 supports select tag.The main objective of select to develop the 
+dropdown mentu to select only one option as per the application reqn.
+
+<select>
+<option></option>
+
+</select>
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB IT SERVICES</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Select_Tag</legend>
+            <center>
+                <form action="" method="post">
+                    <hr>
+                    <select name="" id="">
+                        <option value="">---CITY---</option>
+                        <option value="">Hyderabad</option>
+                        <option value="">Mumbai</option>
+                        <option value="">Banguluru</option>
+                        <option value="">Chennai</option>
+
+                    </select>
+                    <hr>
+                    <br>
+                    <hr>
+                    <select name="" id="">
+                        <option value="">---STATE---</option>
+                        <option value="">TS</option>
+                        <option value="">MH</option>
+                        <option value="">KA</option>
+                        <option value="">TN</option>
+
+                    </select>
+                    <hr>
+                    <br>
+                    <hr>
+                    <select name="" id="">
+                        <option value="">---COUNTRY---</option>
+                        <option value="">India</option>
+                        <option value="">USA</option>
+                        <option value="">UK</option>
+                        <option value="">Canada</option>
+
+                    </select>
+                    <hr>
+
+                    
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr>
+  
+
+        
+   
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB IT SERVICES</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Select_Tag</legend>
+            <center>
+                <form action="" method="post">
+                   
+                    <select name="" id="">
+                        <option value="">---CITY---</option>
+                        <option value="">Hyderabad</option>
+                        <option value="">Mumbai</option>
+                        <option value="">Banguluru</option>
+                        <option value="">Chennai</option>
+
+                    </select>
+                   
+                    <select name="" id="">
+                        <option value="">---STATE---</option>
+                        <option value="">TS</option>
+                        <option value="">MH</option>
+                        <option value="">KA</option>
+                        <option value="">TN</option>
+
+                    </select>
+                  
+                    <select name="" id="">
+                        <option value="">---COUNTRY---</option>
+                        <option value="">India</option>
+                        <option value="">USA</option>
+                        <option value="">UK</option>
+                        <option value="">Canada</option>
+
+                    </select>
+                    <input type="submit" value="IHUB_SELELCT">
+                 
+
+                    
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr>
+  
+
+        
+   
+</body>
+</html>
+
+
+input='file'
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB IT SERVICES</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Select_Tag</legend>
+            <center>
+                <form action="" method="post">
+                    <label for="">Upload a file:</label><input type="file" />
+                    <br>
+                    <br>
+                    <input type="submit" value="SUBMIT">
+                  
+                 
+                 
+
+                    
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr>
+  
+
+        
+   
+</body>
+</html>
+
+
+input="date"
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB IT SERVICES</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Select_Tag</legend>
+            <center>
+                <form action="" method="post">
+                    <input type="date" />
+                    <br>
+                    <br>
+                    <input type="submit" value="SUBMIT">
+                  
+                 
+                 
+
+                    
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr>
+  
+
+        
+   
+</body>
+</html>
+
+
+input type="color"
+=================
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB IT SERVICES</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Select_Tag</legend>
+            <center>
+                <form action="" method="post">
+                    <input type="color" />
+                    <br>
+                    <br>
+                    <input type="submit" value="SUBMIT">
+                  
+                 
+                 
+
+                    
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr>
+  
+
+        
+   
+</body>
+</html>
+
+
+Working with textarea tag:
+=========================
+HTML & HTML5 supports textarea tag.It is paired tag.The main objective of 
+textarea tag is meant commenting purpose.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub.png" rel="icon" sizes="21*21" />
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO IHUB IT SERVICES</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <hr>
+    <center>
+        <fieldset>
+            <legend>Select_Tag</legend>
+            <center>
+                <form action="" method="post">
+                    <textarea name="" id="" cols="30" rows="10" placeholder="Comment about IHUB Placement"></textarea>
+                    <br>
+                    <br>
+                    <input type="submit" value="SUBMIT">
+                 
+                  
+                 
+                 
+
+                    
+                </form>
+            </center>
+        </fieldset>
+    
+
+    </center>
+    <hr>
+  
+
+        
+   
+</body>
+</html>
+
+
+

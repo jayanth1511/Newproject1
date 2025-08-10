@@ -1,0 +1,379 @@
+An operators in JavaScript:
+===========================
+JavaScript supports Following types of operators
+
+->Arithmetic operators
+     +,*,/,%,-,**,++,--
+->Assignment operators
+    a+=b
+->Logical operators
+     logical and  ---> &&
+     logical or  ----> ||
+     logical not ---> !
+
+->Specail type of operators
+->Comparision operators
+     <,<=,>,>=,===,!==
+->Bitwise operators
+
+
+=== and == 
+==========
+=== operator is meant for data  type comparision where == operator 
+is meant content comparision
+
+Ex1:
+====
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>JavaScript Events</tt></h1>
+    </center>
+
+    <script>
+        var a=window.prompt("Enter the value of a:")
+        var b=Number(window.prompt("Enter the value of b:"))
+        var res1=a===b 
+        var res2=a==b
+    
+        document.write("The result is:"+res1)
+        document.write("<hr>")
+        document.write("Data type is:"+typeof(res1))
+        document.write("<hr>")
+        document.write("The result is:"+res2)
+        document.write("<hr>")
+        document.write("Data type is:"+typeof(res2))
+        document.write("<hr>")
+        document.write("The data  type of a:"+typeof(a))
+        document.write("<hr>")
+        document.write("The data  type of b:"+typeof(b))
+
+
+
+    </script>
+
+
+   
+
+
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>JavaScript Events</tt></h1>
+    </center>
+
+    <script>
+        var a=Number(window.prompt("Enter the value of a:"))
+        var b=Number(window.prompt("Enter the value of b:"))
+        var res1=a===b 
+        var res2=a==b
+    
+        document.write("The result is:"+res1)
+        document.write("<hr>")
+        document.write("Data type is:"+typeof(res1))
+        document.write("<hr>")
+        document.write("The result is:"+res2)
+        document.write("<hr>")
+        document.write("Data type is:"+typeof(res2))
+        document.write("<hr>")
+        document.write("The data  type of a:"+typeof(a))
+        document.write("<hr>")
+        document.write("The data  type of b:"+typeof(b))
+
+    </script>
+</body>
+</html>
+
+
+
+Control statementsn in JS:
+===========================
+JavaScript supports following control statements.
+
+->if statement
+->nested if statements - outer if statements should be true then only inner if statement will be true.
+->if-else statement
+->if-else if elseif statement
+->for loop
+->nested for loop
+->for in loop
+->foreach loop
+->while loop
+->nested while loop
+->do while loop
+->switch statement
+->break 
+->continue
+
+
+->if statement:
+===============
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Control statements in JS</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var str1=window.prompt("Enter the stirng here")
+        if(str1=="JavaScript")
+        {
+            document.write(str1+":Meant client_side validation")
+        }
+    </script>
+</body>
+</html>
+
+
+Nested if statement in JS: outer if has to be true then inner if will be executed.if outer if is false then loop will not run output will not come.
+==========================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Control statements in JS</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var username=window.prompt('Enter the username:')
+        var password=window.prompt('Enter the password:')
+        if(username=="Rahul_123")
+        {
+            document.write("User_Name is:"+username)
+            document.write("<hr>")
+            if(password=="R_12345")
+            {
+                document.write("Password is:"+password)
+                document.write("<hr>")
+            }
+        }
+    
+    </script>
+</body>
+</html>
+
+if-else:
+=======
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Control statements in JS</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var email=window.prompt("Enter the email:")
+        var p1=window.prompt('Enter the password:')
+        if(email=="ihub@gmail.com" && p1=="I_12345")
+        {
+            window.alert(email+p1+":Login successfully")
+        }
+        else   
+        {
+            window.alert(email+p1+":Enter the valid details")
+        }
+
+
+    </script>
+</body>
+</html>
+
+
+if else if esle:
+===============
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Control statements in JS</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var city=window.prompt('Enter the city:')
+        if(city=="Hyderabad")
+        {
+            window.alert(city+":Famous biryani")
+        }
+        else if(city=="Banguluru") 
+        {
+            window.alert(city+"Famous for IT companies")
+        }
+        else if(city=="Mumbai")
+        {
+            window.alert(city+":Famous faluda")
+        }
+        else 
+        {
+            window.alert(city+":Enter the proper city")
+        }
+   
+
+
+    </script>
+</body>
+</html>
+
+
+->for loop:
+===========
+
+for(initialization section;condtional check;incremnt/decrement section)
+{
+  body;
+}
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Control statements in JS</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        for(var i=0;i<=10;i++)
+        {
+            document.write(i)
+            document.write("<br>")
+        }
+ 
+
+
+    </script>
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Control statements in JS</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Product_Items=[121,122,123,124,125,126]
+        for(var i=0;i<Product_Items.length;i++)
+        {
+            document.write(i,"-",Product_Items[i])   --------------------i-will give indexing value & P[I]---will give value
+            document.write("<br>")
+        }
+
+  
+ 
+
+
+    </script>
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Control statements in JS</tt></h1>
+    </center>
+    <hr>
+    <br>
+    <script>
+        var Product_Items=[121,122,123,124,125,126]
+        var B=0
+        for(var a=0;a<Product_Items.length;a++)
+        {
+              B=B+Product_Items[a] or B+a
+        }
+        document.write("The sum is:"+B)
+    </script>
+</body>
+</html>
+
+assignment
+-----------
+write a js code take array as list of elements if array elements remove duplicate elemets by for loop.

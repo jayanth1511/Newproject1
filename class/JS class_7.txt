@@ -1,0 +1,637 @@
+Switch statement in JavaScript:
+==============================
+JavaScript supports switch statement.The main objective of switch
+statement is check one or more than one condition.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var grade=window.prompt("Enter the grade here:")
+        switch(grade)
+        {
+            case 'A': 
+               document.write("you passed in first_class")
+               document.write("<hr>")
+               break 
+            case 'B': 
+               document.write("You passed in second_class")
+               break
+            case 'C': 
+                 document.write("You passed an average")
+                 break 
+            default: 
+                 document.write("Ente the proper grade system") 
+                
+        }
+    </script>
+
+    
+</body>
+</html>
+
+
+break statement in JavaScript:
+============================
+JavaScript supports break statement to terminate the script as per 
+application reqn.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var items=[121,123,124,135,710,1,2,3,4,5]
+        for(var a=0;a<items.length;a++)
+        {
+            if(items[a]>700) 
+            {
+                document.write("Dear customer please make IHUB_APP_STORE card")
+                document.write("<hr>")
+                break
+            }
+            document.write("Processing items are:"+items[a])
+            document.write("<hr>")
+        }
+   
+    </script>
+
+    
+</body>
+</html>
+
+continue:
+==========
+JavaScript supports continue statement.The main objective of continue statement
+is skip the current iteration even though condition is satisfied.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var items=[121,123,124,135,710,1,2,3,4,5]
+        for(var a=0;a<items.length;a++)
+        {
+            if(items[a]>700) 
+            {
+                document.write("Dear customer please make IHUB_APP_STORE card")
+                document.write("<hr>")
+                continue
+            }
+            document.write("Processing items are:"+items[a])
+            document.write("<hr>")
+        }
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+regex object data type:
+======================
+JavaScript supports regex object or regular expression.regex object or 
+regular expression can be represent as if you want to represent group of 
+characters as pattern what you are searching then we can go with
+regex object or regular expression.
+
+In javascript regular expression or regex object can be implemented
+as follows
+
+->//i or g
+
+i: Search case sensitive and case in_sensitive only once
+g:Search for only case sensitive for global
+
+
+->match()
+->search()
+
+->match():
+=========
+It is a predefine function in JavaScript.The main objective of match() function 
+is match pattern and retun that pattern 
+
+
+->search():
+========
+It is a predefine function in JavaScript.The main objective of search() function
+is return pattern indexing position 
+
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var str1=window.prompt("Enter the string:")
+        var a=str1.match(/JavaScript/i)
+        if(a!=null)
+        {
+            document.write(a+":Patter is there ...")
+            document.write('<hr>')
+        }
+        else  
+        {
+            document.write(a+":Pattern is not there ...")
+            document.write('<hr>')
+        }
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var str1=window.prompt("Enter the string:")
+        var a=str1.match(/JavaScript/g)
+        if(a!=null)
+        {
+            document.write(a+":Patter is there ...")
+            document.write('<hr>')
+        }
+        else  
+        {
+            document.write(a+":Pattern is not there ...")
+            document.write('<hr>')
+        }
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var str1=window.prompt("Enter the string:")
+        var a=str1.search(/JavaScript/g)
+        if(a!=null)
+        {
+            document.write(a+":Patter is there ...")
+            document.write('<hr>')
+        }
+        else  
+        {
+            document.write(a+":Pattern is not there ...")
+            document.write('<hr>')
+        }
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Characters classes in JavaScript:
+================================
+[abc] ---->Either a,b,c 
+[A-Z] ---->Uppercae AtoZ
+[a-z] --->Lowecase atoz 
+[0-9] ----> only digits from 0-9 
+[a-zA-Z] ---->Both uppercase and lowercase
+[a-zA-Z0-9] ---->Alpha numrical characters uppercase and lowercase and number
+[^a-zA-Z0-9] ---->Only specail characters
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var email = window.prompt('Enter the email:')
+        var A=email.match(/[abc]/g)
+        if(A!=null)
+        {
+            document.write(A+": Pattern is there ...")
+            document.write('<hr>')
+        }
+        else 
+        {
+            document.write(A+":Patter is not there")
+            document.write("<hr>")
+        }
+
+  
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var email = window.prompt('Enter the email:')
+        var A=email.match(/[0-9]/g)
+        if(A!=null)
+        {
+            document.write(A+": Pattern is there ...")
+            document.write('<hr>')
+        }
+        else 
+        {
+            document.write(A+":Patter is not there")
+            document.write("<hr>")
+        }
+
+  
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var email = window.prompt('Enter the email:')
+        var A=email.match(/[a-zA-Z0-9]/g)
+        if(A!=null)
+        {
+            document.write(A+": Pattern is there ...")
+            document.write('<hr>')
+        }
+        else 
+        {
+            document.write(A+":Patter is not there")
+            document.write("<hr>")
+        }
+
+  
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex4:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var email = window.prompt('Enter the email:')
+        var A=email.match(/[^a-zA-Z0-9]/g)
+        if(A!=null)
+        {
+            document.write(A+": Pattern is there ...")
+            document.write('<hr>')
+        }
+        else 
+        {
+            document.write(A+":Patter is not there")
+            document.write("<hr>")
+        }
+
+  
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Predefine classes in JavaScript:
+================================
+\S ---->Except spaces every_thing will be displayed
+\s --->Only spaces
+\d --->Only digits
+\D --->Except digits
+\w --->Alpha numrical charactes inluding _
+\W ----> Only special characters
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var email = window.prompt('Enter the email:')
+        var A=email.match(/\S/g)
+        if(A!=null)
+        {
+            document.write(A+": Pattern is there ...")
+            document.write('<hr>')
+        }
+        else 
+        {
+            document.write(A+":Patter is not there")
+            document.write("<hr>")
+        }
+
+  
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var email = window.prompt('Enter the email:')
+        var A=email.match(/\s/g)
+        if(A!=null)
+        {
+            document.write(A+": Pattern is there ...")
+            document.write('<hr>')
+        }
+        else 
+        {
+            document.write(A+":Patter is not there")
+            document.write("<hr>")
+        }
+
+  
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var email = window.prompt('Enter the email:')
+        var A=email.match(/./g)
+        if(A!=null)
+        {
+            document.write(A+": Pattern is there ...")
+            document.write('<hr>')
+        }
+        else 
+        {
+            document.write(A+":Patter is not there")
+            document.write("<hr>")
+        }
+
+  
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex4:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+
+        var email = window.prompt('Enter the email:')
+        var A=email.match(/\W/g)
+        if(A!=null)
+        {
+            document.write(A+": Pattern is there ...")
+            document.write('<hr>')
+        }
+        else 
+        {
+            document.write(A+":Patter is not there")
+            document.write("<hr>")
+        }
+
+  
+ 
+   
+    </script>
+
+    
+</body>
+</html>
+
+Qunatifiers:
+============
+a ---> Only a's
+a+ --->Atleast one a or more than one a's
+a* --->Atleast one a and zero number of a's and a+1
+a? ---->Only single a's and and zero number of a's and end+1
+a{2}--->Search only 2 a's
+a{2,5} --->Minimum 2 a's and max 5 a's
+^a --->Wheather our pattern starts with a or not
+a$ ---->Wheather our pattern ends with a or not
+ 
+
+
+
+
+
+
+
+
+
+

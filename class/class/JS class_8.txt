@@ -1,0 +1,507 @@
+Quantifiers:
+============
+JavaScript supports quantifiers.Following are the quantifiers in 
+JavaScript
+
+a ---->Only a's
+a+ ---->Alleast one a and more than one a 
+a* ---->Minimum 1 a and more than one a's and zero number of a's
+a? ---->Only one a's and zero number of a's and end+1
+a{2} --->Only 2'a
+a{2,5} --->Minimum 2 or 3 or 4 or 5
+^a --->Wheather our patter starts a or not 
+a$ --->Wheather our pattern ends with a or not
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var pattern=window.prompt('Enter the any patten:')
+        var A=pattern.match(/a/g)
+        if(A!=null)
+        {
+            document.write(A+":Pattern is there ...")
+            document.write("<hr>")
+        }
+        else  
+        {
+            document.write(A+": Pattern is not there ...")
+            document.write("<hr>")
+        }
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex2:
+====
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var pattern=window.prompt('Enter the any patten:')
+        var A=pattern.match(/a+/g)
+        if(A!=null)
+        {
+            document.write(A+":Pattern is there ...")
+            document.write("<hr>")
+        }
+        else  
+        {
+            document.write(A+": Pattern is not there ...")
+            document.write("<hr>")
+        }
+    </script>
+
+    
+</body>
+</html>
+
+OUTPUT
+======
+a,aa,aaa,aaaa:Pattern is there ...
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var pattern=window.prompt('Enter the any patten:')
+        var A=pattern.match(/a*/g)
+        if(A!=null)
+        {
+            document.write(A+":Pattern is there ...")
+            document.write("<hr>")
+        }
+        else  
+        {
+            document.write(A+": Pattern is not there ...")
+            document.write("<hr>")
+        }
+    </script>
+
+    
+</body>
+</html>
+
+OUTPUT:
+======
+a,,,,aa,,,,aaa,,,,,aaaa,,:Pattern is there ...
+
+
+Ex4:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var pattern=window.prompt('Enter the any patten:')
+        var A=pattern.match(/a?/g)
+        if(A!=null)
+        {
+            document.write(A+":Pattern is there ...")
+            document.write("<hr>")
+        }
+        else  
+        {
+            document.write(A+": Pattern is not there ...")
+            document.write("<hr>")
+        }
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex5:
+====
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var pattern=window.prompt('Enter the any patten:')
+        var A=pattern.match(/a{2}/g)
+        if(A!=null)
+        {
+            document.write(A+":Pattern is there ...")
+            document.write("<hr>")
+        }
+        else  
+        {
+            document.write(A+": Pattern is not there ...")
+            document.write("<hr>")
+        }
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex6:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var pattern=window.prompt('Enter the any patten:')
+        var A=pattern.match(/a{2,6}/g)
+        if(A!=null)
+        {
+            document.write(A+":Pattern is there ...")
+            document.write("<hr>")
+        }
+        else  
+        {
+            document.write(A+": Pattern is not there ...")
+            document.write("<hr>")
+        }
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex7:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var pattern=window.prompt('Enter the any patten:')
+        var A=pattern.match(/^a/g)
+        if(A!=null)
+        {
+            document.write(A+":My pattern starts with a")
+            document.write("<hr>")
+        }
+        else  
+        {
+            document.write(A+": My pattern not starts with a")
+            document.write("<hr>")
+        }
+    </script>
+
+    
+</body>
+</html>
+
+
+Ex8:
+====
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var pattern=window.prompt('Enter the any patten:')
+        var A=pattern.match(/a$/g)
+        if(A!=null)
+        {
+            document.write(pattern+" "+A+":My pattern ends with a")
+            document.write("<hr>")
+        }
+        else  
+        {
+            document.write(pattern+" "+A+": My pattern not ends with a")
+            document.write("<hr>")
+        }
+    </script>
+
+    
+</body>
+</html>
+
+Regex object for mobile number:
+===============================
+9090123123  ---->Mobile number series must be start from 6,7,8,9
+[6-9]\d{9}
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+      var number=window.prompt("Enter the number:")
+      var obj1=number.match(/[6-9]\d{9}/g)
+      if(obj1!=null)
+      {
+        document.write(number+" It is valid mobile number")
+        document.write("<hr>")
+      }
+      else  
+      {
+        document.write(number+" : It is In_valid mobile number")
+        document.write("<hr>")
+      }
+
+    </script>
+
+    
+</body>
+</html>
+
+
+Regex object Indian mobile number:
+=================================
++91-9090123123
+[+]{1}[9]{1}[1]{1}-[6-9]\d{9}
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+      var number=window.prompt("Enter Indian Mobile number:")
+      var obj1=number.match(/[+]{1}[9]{1}[1]{1}-[6-9]\d{9}/g)
+      if(obj1!=null)
+      {
+        document.write(number+" It is an Indian Valid mobile number")
+        document.write("<hr>")
+      }
+      else  
+      {
+        document.write(number+" : It is not an Indian Mobile number")
+        document.write("<hr>")
+      }
+
+    </script>
+
+    
+</body>
+</html>
+
+Q1)Develop the following regex object following indian mobile number
+
++91-9090123123 or 91-9090123123 or 9090123123 or 919090123123
+
+
+Regex object for gmail validation:
+==================================
+abcABC_.12345@gmail.com
+
+\w[a-zA-Z0-9._]*@gmail[.]com
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript</tt></h1>
+    </center>
+    <hr>
+    <script>
+      var Gmail=window.prompt("Enter gmail account:")
+      var obj1=Gmail.match(/\w[a-zA-Z0-9._]*@gmail[.]com/g)
+      if(obj1!=null)
+      {
+        document.write(Gmail+" It is valid gmail account")
+        document.write("<hr>")
+      }
+      else  
+      {
+        document.write(Gmail+" : It is In_Valid gmail account")
+        document.write("<hr>")
+      }
+
+    </script>
+
+    
+</body>
+</html>
+
+
+DOM:
+====
+
+JavaScript supports DOM which stands document.object model.The main objective of
+DOM is to how to represent the dynamic of structure of web consent.
+
+D --->document --->html,css,js
+O --->object ---->All HTML & HTML5 tags act as object
+M --->model ---->represent the dynamic web structure.
+
+
+DOM has following methods
+
+->document.write()
+->document.writeln()
+->document.getElementById()
+->document.getElementsByNames()
+->document.getElementsByClassName()
+->document.getElementByTagName()
+
+
+->document.getElementById():
+===========================
+It is a JavaScript method.The main objective of this method is read the values
+from text fields by passig unique id to input field.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>Welcome to JavaScript DOM Implementation</tt></h1>
+    <hr>
+    <br>
+    <hr>
+    <fieldset>
+        <legend>DOM</legend>
+        <center>
+            <form action="" method="post">
+                <label for="">User_Name</label>
+                <input type="text" placeholder="Enter the username" id="A" autocomplete="off">
+                <br>
+                <br>
+                <input type="submit" value="Validate" onclick="Test_Case1()">
+
+            </form>
+        </center>
+      
+    </fieldset>
+    <hr>
+
+    <script>
+        function Test_Case1()
+        {
+            var user_name=document.getElementById("A").value
+            document.write("My username is:"+user_name)
+            document.write("<hr>")
+        }
+    </script>
+   
+    
+</body>
+</html>
+
+
+

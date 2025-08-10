@@ -1,0 +1,381 @@
+What is difference between visibility:hidden and display:none
+=============================================================
+
+
+visibility:hidden:
+==================
+index1.html:
+-----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <center>
+    <div class="A">A block</div>
+    <hr>
+    <div class="B">B block</div>
+    <hr>
+    <div class="C">C block</div>
+    <hr>
+    <div class="D">D block</div>
+    <hr>
+    <div class="E">E block</div>
+    </center>
+
+
+    
+</body>
+</html>
+
+
+index1.css:
+----------
+.A 
+{
+    width:200px;
+    height:200px;
+    background-color: brown;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+
+}
+.B
+{
+    width:200px;
+    height:200px;
+    background-color:black;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+    visibility:hidden;
+
+}
+.C
+{
+    width:200px;
+    height:200px;
+    background-color:green;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+
+}
+.D
+{
+    width:200px;
+    height:200px;
+    background-color:orange;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+
+}
+.E
+{
+    width:200px;
+    height:200px;
+    background-color:purple;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+
+}
+
+
+display:none:
+------------
+index1.html
+-----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <center>
+    <div class="A">A block</div>
+    <hr>
+    <div class="B">B block</div>
+    <hr>
+    <div class="C">C block</div>
+    <hr>
+    <div class="D">D block</div>
+    <hr>
+    <div class="E">E block</div>
+    </center>
+
+
+    
+</body>
+</html>
+
+
+index1.css:
+==========
+.A 
+{
+    width:200px;
+    height:200px;
+    background-color: brown;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+
+}
+.B
+{
+    width:200px;
+    height:200px;
+    background-color:black;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+    display:none;
+
+}
+.C
+{
+    width:200px;
+    height:200px;
+    background-color:green;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+
+}
+.D
+{
+    width:200px;
+    height:200px;
+    background-color:orange;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+
+}
+.E
+{
+    width:200px;
+    height:200px;
+    background-color:purple;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    font-size:16px;
+
+}
+
+
+display:
+-------
+none
+inline
+inline-block
+block
+flux
+
+
+display:inline:
+==============
+While developing the frontEnd or user_interface with display:inline
+height and width properties is not applicable
+
+
+index1.html:
+===========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <hr>
+    <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="">ABOUT</a></li>
+        <li><a href="">SERVICES</a></li>
+        <li><a href="">CLIENTS</a> </li>
+        <li><a href="">CONTACT</a></li>
+    </ul>
+    <hr>
+
+
+    
+</body>
+</html>
+
+
+index1.css:
+===========
+ul 
+{
+    list-style: none;
+}
+ul>li>a 
+{
+    text-decoration:none;
+}
+li 
+{
+    width:100%;
+    height:37px;
+    background-color: brown;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    border:3px solid black;
+    padding-top:5px;
+    display:inline;
+    cursor:pointer;
+    margin-left:50px;
+}
+
+
+display:inline-block:
+====================
+
+index1.html:
+===========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <hr>
+    <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="">ABOUT</a></li>
+        <li><a href="">SERVICES</a></li>
+        <li><a href="">CLIENTS</a> </li>
+        <li><a href="">CONTACT</a></li>
+    </ul>
+    <hr>
+
+
+    
+</body>
+</html>
+
+
+index1.css:
+===========
+ul 
+{
+    list-style: none;
+}
+ul>li>a 
+{
+    text-decoration:none;
+}
+li 
+{
+    width:100px;
+    height:30px;
+    background-color: brown;
+    color:white;
+    border-radius:15px;
+    text-align:center;
+    font-family:monospace;
+    border:3px solid black;
+    padding-top:12px;
+    display:inline-block;
+    cursor:pointer;
+
+  
+}
+li:hover 
+{
+    background-color: cyan;
+    color:red;
+}
+
+
+display:block:
+=============
+
+Ex1:
+====
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <hr>
+    <span>HOME</span>
+    <span>ABOUT</span>
+    <span>SERVICES</span>
+    <span>CLIENTS</span>
+    <span>CONTACT</span>
+    <hr>
+</body>
+</html>
+
+index1.css:
+==========
+span 
+{
+    width:150px;
+    height:33px;
+    background-color: crimson;
+    color:white;
+    border-radius:15px;
+    border:2px solid black;
+    text-align:center;
+    margin:8px;
+    display:block;
+    padding-top:8px;
+    font-family:monospace;
+    text-transform: uppercase;
+    font-size:18px;
+}
+
+
+
+
+Note-
+==========
+while working with position properties position=relative can be written  to the parent tag as per application requirement for alignment purose.
+
+
+
+

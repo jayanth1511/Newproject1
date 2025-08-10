@@ -1,0 +1,36 @@
+What is HTML?
+
+HTML stands for HyperText Markup Language. It's the standard markup language for creating web pages.
+What is HTML5?
+
+HTML5 is the latest version of HTML, introducing new elements, attributes, and functionalities to enhance web development.
+Differentiate between HTML and HTML5.
+
+HTML is the older version of the markup language, while HTML5 is the latest version.
+HTML has limited multimedia support, while HTML5 has native support for audio, video, and canvas elements.
+HTML does not have native support for offline web applications, whereas HTML5 introduces features like Application Cache and Web Storage for offline capabilities.
+HTML lacks semantic elements for structuring web pages effectively, while HTML5 introduces semantic elements like <header>, <footer>, <nav>, etc., for better structure and accessibility.
+HTML requires the use of plugins for multimedia playback, whereas HTML5 provides native support for multimedia elements, reducing the need for plugins like Flash.
+What are some of the new features introduced in HTML5?
+
+New semantic elements such as <header>, <footer>, <nav>, <article>, <section>, etc.
+Native support for audio, video, and canvas elements.
+Introduction of new form input types like <input type="date">, <input type="email">, <input type="url">, etc.
+Offline application caching through the Application Cache API.
+Web Storage for storing data locally in the browser.
+Web Workers for running scripts in the background.
+Geolocation API for obtaining the user's geographical location.
+Support for drag-and-drop functionality.
+Improved support for CSS3.
+How does HTML5 improve multimedia support compared to HTML?
+
+HTML5 provides native support for audio and video elements, eliminating the need for third-party plugins like Flash.
+It offers better control over multimedia elements through APIs, allowing developers to manipulate media playback programmatically.
+HTML5 supports various multimedia formats natively, reducing compatibility issues across different devices and browsers.
+What are some of the advantages of using HTML5 over HTML?
+
+Enhanced multimedia support without the need for plugins.
+Improved semantics with new structural elements for better accessibility and SEO.
+Introduction of new APIs for offline web applications, local storage, and multimedia manipulation.
+Better support for modern web standards and technologies.
+Increased performance and efficiency in web development.

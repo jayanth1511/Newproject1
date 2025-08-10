@@ -1,0 +1,322 @@
+Where can we use javascript in real time application:
+=====================================================
+->To perform clientside validation
+->To develop dynamic dropdown menu
+->To work on dailog boxes
+->To display date and time
+->To display clock different zone time
+
+
+How many ways we can write javascript:
+======================================
+JavaScript can be written in three ways
+
+->Inside the body tag followed by script paired tag
+->Inside the head tag followed by script paired tag
+->Using external JS with .JS extension
+
+
+document.write():-like print() in python
+================
+It is a method in JavaScript which is present in DOM.The main objective of
+this method is dispay the dynamic content on the web page.we can use html tags inside this h1 & tt.html & css act like objects in js.
+
+
+->Inside the body tag followed by script paired tag:
+====================================================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <script>
+        document.write("Welcome to JavaScript")
+    </script>
+
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <script>
+        document.write("<h1><tt>Welcome to JavaScript</h1></tt>")
+    </script>
+
+</body>
+</html>
+
+interview question
+---------------------
+how is js dynamic below ex explained.
+
+
+Ex3:-
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <script>
+        document.write(10000+16000)
+    </script>
+
+</body>
+</html>
+
+
+->Inside the head tag followed by script paired tag:
+===================================================
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+    <script>
+        document.write(120-20)
+    </script>
+</head>
+<body>
+  
+
+</body>
+</html>
+
+->Using external JS with .JS extension:
+=======================================
+
+index1.html:
+===========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+    <script src="index1.js"></script>
+
+</head>
+<body>
+  
+
+</body>
+</html>
+
+
+index1.js:
+=========
+document.write("Welcome to external JavaScript")
+document.write("<hr>")
+document.write(12000-120)
+
+
+How to define or declare a variable in JavaScript:
+================================================
+JavaScript allows to define or declare a variable with three ways
+
+->Using var 
+->Using let 
+->Using const
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO JAVASCRIPT AT IHUB</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var Eid=1001
+        let Ename="Rahul Sharma"
+        const Esal=29000 
+        document.write("Employee_Id is:"+Eid)
+        document.write("<hr>")
+        document.write("Employee_Name is:"+Ename)
+        document.write("<hr>")
+        document.write("Esal is:"+Esal)
+    </script>
+</body>
+</html>
+
+
+console.log():
+=============
+It is a method in JavaScript.The main objective of this method is to 
+perform debugging operations at clientside.Debugging is nothing but
+finding and fix the bugs.
+display on console of browser
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO JAVASCRIPT AT IHUB</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var obj1=1500 
+        var obj2=1600 
+        var res1=obj1+obj2 
+        document.write("The sum is:"+res1)
+        console.log("The sum is:"+res1)
+       
+    </script>
+</body>
+</html>
+
+
+Dailog boxes:
+============
+JavaScript supports dailog boxes.The main objective of dailog boxes is to 
+intimation to end user.Following are the dailog boxes in JavaScript.
+
+->alert() or window.alert()
+->confirm() or window.confirm()
+->prompt() or window.prompt()
+
+Note:
+=====
+Dailog boxes are first entry point on the web page
+
+->alert() or window.alert()
+===========================
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO JAVASCRIPT AT IHUB</tt></h1>
+    </center>
+    <hr>
+    <script>
+        window.alert("Welcome to JS at IHUB")
+      
+    </script>
+</body>
+</html>
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO JAVASCRIPT AT IHUB</tt></h1>
+    </center>
+    <hr>
+    <script>
+        alert("1")
+        alert("2")
+        alert("3")
+        alert("4")
+      
+    </script>
+</body>
+</html>
+
+
+->confirm() or window.confirm():
+==============================
+confirm() or window.confirm() are the dailog boxes in JavaScript.The main 
+objective of confirm() or window.confirm() is to provide the intimation to enduser
+wheather to proceed for next level operations.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB</title>
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <hr>
+    <center>
+    <h1><tt>WELCOME TO JAVASCRIPT AT IHUB</tt></h1>
+    </center>
+    <hr>
+    <script>
+        var obj1=window.confirm('Do you continue the process or not:')
+        window.alert("The result is:"+obj1)
+        console.log("The result is:"+obj1)
+        document.write("The result is:"+obj1)
+    
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

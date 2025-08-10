@@ -1,0 +1,40 @@
+GET & POST Method in HTML
+==============================
+
+In HTML, the <form> element is used to create a form that collects user input. When a user submits a form, the data is sent to the server for processing. There are two commonly used methods for sending data from a form to the server: GET and POST.
+
+GET Method:
+
+The GET method sends the form data appended to the URL as a query string.
+It is suitable for forms with a small amount of data that do not involve sensitive information.
+It has limitations on the amount of data that can be sent, as URLs have length restrictions.
+It is idempotent, meaning that making the same request multiple times will yield the same result.
+Example:
+
+html
+Copy code
+<form action="process_get.php" method="get">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name">
+    <input type="submit" value="Submit">
+</form>
+When submitted, this form will send the data to a server-side script (process_get.php in this case) using the GET method. The URL will look something like this: process_get.php?name=John.
+
+POST Method:
+
+The POST method sends the form data in the body of the HTTP request.
+It is suitable for forms with large amounts of data and for sending sensitive information, as data is not appended to the URL.
+It does not have limitations on the amount of data that can be sent.
+It is not idempotent, meaning that making the same request multiple times might yield different results if the server state changes.
+Example:
+
+html
+Copy code
+<form action="process_post.php" method="post">
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+    <input type="submit" value="Submit">
+</form>
+When submitted, this form will send the data to a server-side script (process_post.php in this case) using the POST method. The data will be sent in the body of the HTTP request, rather than appended to the URL.
+
+In summary, the choice between GET and POST depends on factors such as the amount and sensitivity of the data being sent, as well as the desired behavior of the request.

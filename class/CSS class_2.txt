@@ -1,0 +1,260 @@
+margin property in CSS & CSS3:
+=============================
+CSS & CSS3 supports margin property.The main objective of margin property is
+meant page level operations.
+
+margin:30px
+or 
+margin:20px 22px 18px 19px
+or 
+margin-top
+or 
+margin-bottom
+or
+margin-left
+or
+margin-right
+
+
+index1.html:
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <div class="abc"></div>
+
+    
+</body>
+</html>
+
+index1.css:
+===========
+.abc 
+{
+width:200px;
+height:200px;
+background-color: brown;
+border-radius:15px;
+margin-left:190px;
+margin-top:50px;
+    
+}
+
+
+index1.html:
+===========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <div class="abc"></div>
+
+    
+</body>
+</html>
+
+
+index1.css:
+=========
+.abc 
+{
+width:200px;
+height:200px;
+background-color: brown;
+border-radius:15px;
+margin:60px;  
+}
+
+
+index1.html:
+============
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <div class="abc"></div>
+
+    
+</body>
+</html>
+
+
+
+index1.css:
+=========
+.abc 
+{
+width:200px;
+height:200px;
+background-color: brown;
+border-radius:15px;
+margin:15px 20px 16px 12px;   
+}
+
+
+Padding property in CSS:
+=======================
+CSS & CSS3 supports padding property.The main objective of padding property 
+for alignment purpose of content of the block
+
+
+index1.html:
+===========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <div class="abc">
+   
+        <h1><tt>WELCOME TO IHUB</tt></h1>
+     
+        <table>
+            <tr>
+                <td><label for="">User_Name</label></td>
+                <td><input type="text" placeholder="username" required autocomplete="off"></td>
+
+            </tr>
+            <tr>
+                <td><label for="">Password</label></td>
+                <td><input type="password" placeholder="password" required autocomplete="off"></td>
+
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="submit" value="IHUB_LOGIN">
+                    <input type="reset" value="IHUB_RESET">
+                
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    
+</body>
+</html>
+
+
+index1.css:
+==========
+.abc 
+{
+width:450px;
+height:200px;
+background-color: brown;
+border-radius:15px;
+color:white;
+margin-left:70px;
+padding-left:120px;
+padding-top:50px;
+ 
+}
+
+Working with float property:
+============================
+CSS & CSS3 supports float property.The main objective of float property is alignment purpose
+
+float:left,right,center
+
+
+index1.html:
+=========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <header class="A">Header Component</header>
+    <section class="B">Block_A_Component</section>
+    <section class="C">Block_B_Component</section>
+    <footer class="D">Footer Component</footer>
+
+    
+</body>
+</html>
+
+
+index1.css:
+==========
+.A 
+{
+    width:100%;
+    height:60px;
+    background-color: darkred;
+    color:white;
+    text-align:center;
+    border-radius:15px;
+    border:3px solid green;
+    font-family:monospace;
+    font-size:20px;
+    padding-top:30px;
+}
+.D
+{
+    width:100%;
+    height:60px;
+    background-color: darkred;
+    color:white;
+    text-align:center;
+    border-radius:15px;
+    border:3px solid green;
+    font-family:monospace;
+    font-size:20px;
+    padding-top:30px;
+    margin-top:275px;
+}
+.B 
+{
+    width:250px;
+    height:250px;
+    background-color: darkred;
+    color:white;
+    text-align:center;
+    border-radius:15px;
+    border:3px solid green;
+    margin-top:10px;
+    float:left;
+    font-family:monospace;
+    font-size:20px;
+}
+.C
+{
+    width:250px;
+    height:250px;
+    background-color: darkred;
+    color:white;
+    text-align:center;
+    border-radius:15px;
+    border:3px solid green;
+    margin-top:10px;
+    float:right;
+    font-family:monospace;
+    font-size:20px;
+}
+
+
+ 

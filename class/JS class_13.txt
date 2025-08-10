@@ -1,0 +1,501 @@
+Encupsulation in JavaScript:
+===========================
+JavaScript supports Encupsulation using var keyword.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+        class Product 
+        {
+            constructor()
+            {
+                var Pid 
+                var Pname 
+                var Price
+            }
+            setPid(Pid)
+            {
+                this.Pid=Pid
+            }
+            getPid()
+            {
+                return this.Pid
+            }
+            setPname(Pname)
+            {
+                this.Pname=Pname
+            }
+            getPname()
+            {
+                return this.Pname
+            }
+            setPrice(Price)
+            {
+                this.Price=Price
+            }
+            getPrice()
+            {
+                return this.Price
+            }
+        }
+        var P1 = new Product()
+        P1.setPid(1001)
+        P1.setPname("LCD TV")
+        P1.setPrice(16000)
+        document.write("Pid is:"+P1.getPid())
+        document.write("<hr>")
+        document.write("Pname is:"+P1.getPname())
+        document.write("<hr>")
+        document.write("Price is:"+P1.getPrice())
+
+    </script> 
+</body>
+</html>
+
+
+Prototypes in JavaScript:
+========================
+JavaScript supports Prototypes which are functions.We can prototypes as 
+follows 
+
+Employee.prototype.fullName=function()
+{
+}
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+        function Employees(First_Name,Last_Name)
+        {
+            this.First_Name=First_Name 
+            this.Last_Name=Last_Name 
+        }
+        Employees.prototype.fullName=function()
+        {
+            return this.First_Name+" "+this.Last_Name
+        }
+        var e1 = new Employees('Rahul','Sharma')
+        var e2 = new Employees('Ajay','Sharma')
+        var e3 = new Employees('Preethi','Sharma')
+        document.write("Full name is:"+e1.fullName())
+        document.write("<hr>")
+        document.write("Full name is:"+e2.fullName())
+        document.write("<hr>")
+        document.write("Full name is:"+e3.fullName())
+
+
+    </script>
+</body>
+</html>
+
+
+->Promises in JavaScript:
+=======================
+JavaScript supports promises.It is an object.The main objective of 
+promise is to perform asynchronous operations as per the application re
+reqn.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+     var P1 = new Promise(function(resolve,reject){
+        var a=100+900 
+        if(a==1000)
+        {
+            resolve("Operation is done successfully ....")
+        }
+        else 
+        {
+            reject("Operation is not completed")
+        }
+     })
+        P1.then(function(fromResolve){
+            document.write('Request us:'+fromResolve)
+        }).catch(function(fromReject){
+            document.write("Request is:"+fromReject)
+        })
+    
+
+
+    </script>
+</body>
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+     var P1 = new Promise(function(resolve,reject){
+        var a=100+900 
+        if(a==100)
+        {
+            resolve("Operation is done successfully ....")
+        }
+        else 
+        {
+            reject("Operation is not completed")
+        }
+     })
+        P1.then(function(fromResolve){
+            document.write('Request us:'+fromResolve)
+        }).catch(function(fromReject){
+            document.write("Request is:"+fromReject)
+        })
+    
+
+
+    </script>
+</body>
+</html>
+
+
+callback function:
+=================
+JavaScript supports callback function.It can be represent as 
+a function can be used as argument or parameter to antother function then 
+it is said to be callback function.In JavaScript there are two types
+of callback functions 
+       ->sychronous callback function
+       ->Asychronous callback function
+
+->sychronous callback function:
+==============================
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+        function Test_Case1(name,callback)
+        {
+            console.log("Hi"+ "My name is:"+name)
+            callback()
+            
+        }
+        function Test_Case2()
+        {
+            console.log("I'm Test_case1 callback function")
+        }
+        Test_Case1("Rahul Sharma",Test_Case2)
+    </script>
+</body>
+</html>
+
+
+->Asychronous callback function:
+===============================
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+        function Test_Case1(name,callback)
+        {
+            console.log("Hi"+ "My name is:"+name)
+            callback()
+            document.write('<hr>')
+        }
+        function Test_Case2()
+        {
+            console.log("I'm Test_case1 callback function")
+        }
+        setTimeout(Test_Case2,8000)
+        Test_Case1("Rahul Sharma",Test_Case2)
+    </script>
+</body>
+</html>
+
+
+Polymorphism:
+============
+JavaScript supports polymorphism.
+
+
+Ex1:
+==
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+
+        class A 
+        {
+            m1()
+            {
+                document.write('A class implementation')
+                document.write("<hr>")
+            }
+        }
+        class B extends A 
+        {
+            m1()
+            {
+             document.write("B class implementations")
+             document.write('<hr>')
+            }
+        }
+        class C extends B 
+        {
+            m1()
+            {
+                document.write("C class implementations")
+                document.write("<hr>")
+            }
+        }
+        var obj1 = [new A(),new B(),new C()]
+        obj1.forEach(function(obj2){
+            obj2.m1()
+
+        })
+
+
+    
+    </script>
+
+</html>
+
+
+What is difference between var and let?
+=======================================
+We can define or declare a variable in JavaScript using var and 
+let keyword.
+
+var is meant for functional block elements
+let is meant for only block level elements
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+        function IHUB()
+        {
+            for(let a=0;a<=10;a++)
+            {
+                document.write(a+"<br>")
+            }
+        }
+        IHUB()
+
+    </script>
+
+</html>
+
+
+Ex2:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+        function IHUB()
+        {
+            for(let a=0;a<=10;a++)
+            {
+               
+            }
+            document.write(a+"<br>")
+        }
+        IHUB()
+
+    </script>
+
+</html>
+
+
+Ex3:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+        function IHUB()
+        {
+            for(var a=0;a<=10;a++)
+            {
+                document.write(a+"<hr>")
+            }
+          
+        }
+        IHUB()
+
+    </script>
+
+</html>
+
+Ex4:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+        function IHUB()
+        {
+            for(var a=0;a<=10;a++)
+            {
+              
+            }
+            document.write(a+"<hr>")
+          
+        }
+        IHUB()
+
+    </script>
+
+</html>
+
+
+Ex5:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>JavaScript</tt></h1>
+    <hr>
+    </center>
+    <script>
+
+        var Eid=1001 
+        let Ename="Rahul"
+   
+
+    </script>
+
+</html>
+
+

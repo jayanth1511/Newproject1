@@ -1,0 +1,365 @@
+CSS & CSS3:
+==========
+CSS & CSS3 stands for casacading style sheet.The main objective of 
+CSS & CSS3 properties for better look and fil.
+
+
+Jira
+----------
+use below link
+
+https://gulshangcd23.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
+
+
+
+We can write the CSS & CSS3 in three foramt:
+===========================================
+->Inline CSS
+->Internal or page level CSS
+->External CSS
+
+
+->Inline CSS:
+=============
+Inline CSS can be represent as if we are using CSS & CSS3 properties inside 
+an opening tag followed by style attribute with CSS & CSS3 properties then it 
+said to be Inline CSS.
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML_5</title>
+</head>
+<body>
+    <h1 style="background-color: red;color:white;text-align:center;">Welcome to IHUB_APP_STORE</h1>
+ 
+    
+</body>
+</html>
+
+
+->Internal CSS or Page level CSS:
+================================
+Internal CSS is also known as page level CSS.It can be represent if we are using CSS & CSS3 properties
+inside the head tag followed  style paired tag then it is said to be internal CSS or page level CSS.
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML_5</title>
+    <style>
+        h1 
+        {
+            background-color: black;
+            color:white;
+            text-align:center;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to IHUB_STORE_APP</h1>
+ 
+    
+</body>
+</html>
+
+
+->External CSS:
+===============
+External CSS can be represent as if we are creating seprate file with .css extension
+and applying the CSS & CSS3 properties.Then it is said to be external CSS.
+
+
+Ex1:
+===
+index1.html
+-----------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <h1>Welcome to IHUB_STORE_APP</h1>
+ 
+    
+</body>
+</html>
+
+
+index1.css:
+=========
+h1 
+{
+    background-color: darkblue;
+    color:white;
+    text-align:center;
+}
+
+
+What is selector in CSS & CSS3?
+=================================
+Selectors are used to target the HTML elements on our web pages that we want to style.CSS type selectors matches elements by node name.It selects elements of the given type within a document.
+selector can be represent if we are writing the constent insid the 
+opening tag then it is said to be selector.Following types of selector 
+is avaialable in CSS & CSS3
+
+->Using id selector
+->Using class selector(***)
+->Using tag based selector
+->Using group by selector
+->Using universal selector
+
+
+->Using id selector(#):
+=====================
+
+index1.html
+==========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <h1 id="ABC">Welcome to IHUB_STORE_APP</h1>
+ 
+    
+</body>
+</html>
+
+
+index1.css:
+=========
+#ABC 
+{
+    background-color: coral;
+    color:white;
+    text-align:center;
+}
+
+->Using class selector(.followed name):
+=======================================
+
+index1.html
+===========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <h1 class="abc">Welcome to IHUB_STORE_APP</h1>
+ 
+    
+</body>
+</html>
+
+
+index1.css:
+===========
+.abc 
+{
+    background-color: cyan;
+    color:black;
+    text-align:center;
+}
+
+
+->Using tag based selector:
+==========================
+
+index1.html
+==========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+    <h1>Welcome to IHUB_STORE_APP</h1>
+ 
+    
+</body>
+</html>
+
+
+index1.css:
+==========
+h1
+{
+    background-color: deeppink;
+    color:blue;
+    text-align:center;
+}
+
+->group by selector(,):
+===================
+
+index1.html:
+------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+ <h1>I_HUB_ONE</h1>
+ <hr>
+ <h2>I_HUB_TWO</h2>
+ <hr>
+ <h3>I_HUB_THREE</h3>
+ <hr>
+ <h4>I_HUB_FOUR</h4>
+ <hr>
+ <h5>I_HUB_FIVE</h5>
+ <hr>
+ <h6>I_HUB_SIX</h6>
+    
+</body>
+</html>
+
+
+index1.css:
+=========
+h1,h3,h6 
+{
+    background-color: indigo;
+    color:white;
+    text-align:center;
+}
+
+->Universal selector(*):
+====================
+
+index1.html:
+==========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+ <h1>I_HUB_ONE</h1>
+ <h2>I_HUB_TWO</h2>
+ <h3>I_HUB_THREE</h3>
+ <h4>I_HUB_FOUR</h4>
+ <h5>I_HUB_FIVE</h5>
+ <h6>I_HUB_SIX</h6>
+    
+</body>
+</html>
+
+
+index1.css:
+==========
+* 
+{
+    border:3px solid black;
+}
+
+
+CSS & CSS3 properties:
+====================
+text
+-----
+  .text-align
+  .font-family
+  .font-size
+  .text-decoration
+  .text-shadow
+
+width:pixels/%/rem 
+height:pixels/%/rem
+
+background:
+    backround-color
+    background-url:("")
+    background-size:cover
+
+margin property
+     margin:some pixel --->For each side particular pixels
+     margin:10px 20px 12px 14px
+     margin-top:
+     margin-botton
+     margin-right
+     margin-left
+
+Note:
+-----
+margin can be given in using negative pixels as well
+
+padding properties:
+=================
+     padding:some pixels frol all sides
+     padding:2px 3px 5px 7px
+     padding-top
+     padding-botton
+     padding-right
+     padding-bottom
+
+float property:
+==============
+      left,right,center
+
+border:
+=====
+    border:somepx solid some color
+    border-top
+    border-bottom
+    border-right
+    border-left
+    border-radius
+
+display:
+=========
+    none
+    inline
+    inline-block
+    block
+    flux 
+
+Positions:
+    static
+    absolute
+    fixed
+    sticky
+    inherit
+
+
+cursor:
+    pointer
+
+visbility
+     
+  
+  
+

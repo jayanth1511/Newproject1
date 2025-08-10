@@ -1,0 +1,120 @@
+2nd june 
+Reactjs
+
+
+->Single page applications
+==========================
+It is process or methodlogy navigate from one compoent to another
+component without reloading a page
+
+->Responsive single page applications
+=====================================
+
+Difference between HTML & HTML5
+----------------------------------------------------------
+HTML5 is the latest version of HTML and supports new markup language functionalities such as multimedia, 
+new tags and elements as well as new APIs. HTML5 also supports audio and video. HTML does not provide native audio and video support. 
+HTML5 provides native audio and video support
+
+HTML5 is 5th version of HTML
+
+1.Introduction of audio and video
+2.Browser cache is used to store data in HTML,in case of HTML5 web sql used to store data.
+3.Audio and video tag
+4.loops used in html5.
+
+What is web development process?
+=============================
+It is the process or methodlogy to develop two types of applications
+
+->Intra_net applications --->private
+->Internet applications--->
+      ->BWA
+      ->EWA
+      ->SMWA
+      ->ERP WA
+
+
+HTML:
+====
+->HTML stands for hypertext markup language.The main objective of 
+HTML & HTML5 is represent content on web or internet.
+
+->HTML is a technology not programming language.
+
+->HTML or HTML5 are tag based technology which consist of two types
+of tags
+
+  ->Paired tag
+  ->Unpaired tag
+
+->Paired tag:
+============
+Paired tag can be represent as if we are using combination of 
+an opening and closing tag.
+
+opening tag --->  <html> 
+
+closing tag ---> </html>
+
+paired tag
+<html></html>
+
+
+unpaired tag:
+============
+unpaired tag can be represent as a tag which is having self closed
+tag.
+<input /> --->unpaired tag
+
+HTML Overview
+-----------------------
+1.Basic Tags
+2.Lists-ordered & unordered
+3.Divs & Spans
+4.Tables
+5.Forms
+
+How to save a html file:
+=======================
+.html or .htm
+
+
+index1.html
+===========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+</head>
+<body>
+    
+</body>
+</html
+
+
+How to create fav icon:
+======================
+We can create a fav icon using link unpaired tag
+
+index1.html:
+==========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHUB_STORE</title>
+ <link  href="C:\Users\Admin\Desktop\UI_Sessions\ihub2.png" rel="icon" sizes="16*16" />
+</head>
+<body>
+    
+</body>
+</html>
+
+
+
+
+

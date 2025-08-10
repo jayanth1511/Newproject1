@@ -1,0 +1,106 @@
+Full Stack Python development Course:
+====================================
+->To become a full stack python developer
+
+It is a combination of FrontEnd and backend(Python Language,Databases)
+
+
+UI technologies or FrontEnd technologies or Web technologies
+
+The first version of HTML was written by Tim Berners-Lee in 1993. Since then, there have been many different versions of HTML. The most widely used version throughout the 2000's was HTML 4.01, which became an official standard in December 1999.
+Sir Timothy John Berners-Lee OM KBE FRS FREng FRSA DFBCS RDI (born 8 June 1955), also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, the HTML markup language, the URL system, and HTTP.
+
+To UI or frontend or Web technologies
+=====================================
+
+->What is Web?-Web is internet FTP,Communication protocol we can share information
+->What is web application and its component?-an application which provide some set of services or functionalities if you provide or pass some information is called web application
+Def-An application which provide the set of services or set of functionalities over web is called web application.Every web application has 2 major components-1.Front End.
+2.Backend-Python.
+
+What is Frontend and userinterface?-Both are same.
+Def-A user or enduser like laptop or what are they seeing in front of screen after entering URL is called Frontend or userinterface.
+->What is web development process?
+1.Intra_net applications-private internal website of company.
+2.Internet applications.-eg fb,whatsapp.
+
+Internet applications
+----------------------------------
+1.Business Web application-Spicejet,IRCTC,Book my show
+2.Ecommerce Web application-Amazon,Flipkart.
+3.Social Media Web Application-FB,Twitter,Instagram
+4.Enterprise Resource Planning Website Application
+1.Product Base Companies-TCS.
+2.Service Based Companies-Infosys.
+
+>What is Web?
+============
+
+->What is web application and its component?:
+=============================================
+
+
+->FrontEnd
+->BackEnd
+
+
+What is FrontEnd or User_Interface?
+-----------------------------------
+
+->HTML & HTML5
+->CSS & CSS3
+->*******JavaScript *******
+->Bootstrap
+->AngularJS
+->Angular --->Typescript
+->ReactJS
+->React_Native 
+
+
+->Static web applications
+->Responsive static web applications
+->Dynamic web applications
+->Responsive Dynamic web applications
+->Single Page applications
+->Responsive Single Applications
+
+HTML
+--------------------
+1.Head
+CSS & JS is written or called inside the head tag
+2.Body-Contents of the webpage are written in body tag.
+
+Paired Tags-head,title,p,b,i,div,forms-opening and closing tags-
+Unpaired tags
+
+Django Framework
+-------------------------------------
+how to install django?
+--------------------------------------
+pip install django
+
+how to check the django-version in my system?
+------------------------------------------------------------------------
+django-admin --version
+4.2
+
+Structure of Django
+--------------------------------------
+MVT principle
+M-Models
+V-Views
+T-Templates
+
+Models-models.py we write the database queries here.
+Views-views.py we write the business logic
+-Functional based approach
+-Class based vapproach
+
+Templates-
+HTML,CSS,JS files here
+
+<html>
+</html>
+
+
+

@@ -1,0 +1,239 @@
+Real Time validation using JS:
+==============================
+
+UserName:Rahul_12345---[A-Z]{1}[a-z]*[_]{1}[0-9]{5}
+Password:R_123567 --- [A-Z]{1}[_]{1}[0-9]{7}
+
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+    <hr>
+    <h1><tt>WELCOME TO IHUB STUDENT_LOGIN</tt></h1>
+    <hr>
+    </center>
+    <br>
+
+    <fieldset>
+        <legend>STUDENT_LOGIN</legend>
+        <center>
+            <table border="7">
+                <form action="" method="post" onsubmit="return Test_Case1()">
+                <tr>
+                    <td><label for="">User_Name</label></td>
+                    <td><input type="text" placeholder="username" id="A" autocomplete="off"></td>
+                    <td><span id="AAA"></span></td>
+                </tr>
+                <tr>
+                    <td><label for="">Password</label></td>
+                    <td><input type="password" placeholder="password" id="B" autocomplete="off"></td>
+                    <td><span id="BBB"></span></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="IHUB_LOGIN">
+                        <input type="reset" value="RESET">
+                    
+                    </td>
+                </tr>
+                </form>
+
+            </table>
+        </center>
+    </fieldset>
+
+    <script>
+        function  Test_Case1()
+        {
+            var username=document.getElementById('A').value 
+            var password=document.getElementById('B').value
+            var A=username.match(/[A-Z]{1}[a-z]*[_]{1}[0-9]{5}/g)
+            var B=password.match(/[A-Z]{1}[_]{1}[0-9]{7}/g)
+            if(username==""||username==null)
+            {
+                window.alert('User_Name is required')
+                document.getElementById('AAA').innerHTML="***User_Name is required***"
+                return false
+            }
+            else if(A==""||A==null)
+            {
+                window.alert(username+":In_Valid username")
+                document.getElementById('AAA').innerHTML=username+":In_Valid user_name:-->Ex:Rahul_12345"
+                return false
+            }
+            if(password==""||password==null)
+            {
+                window.alert('Password is required')
+                document.getElementById('BBB').innerHTML="***Password is required***"
+                return false
+            }
+            else if(B==""||B==null)
+            {
+                window.alert(password+":In_Valid password")
+                document.getElementById('BBB').innerHTML=password+":In_Valid password:-->Ex:R_1234567"
+                return false
+            }
+
+        
+
+
+        }
+    </script>
+    
+</body>
+</html>
+
+
+
+High order functions in JS:
+===========================
+JavaScript supports high order function.High Order function can be represent as 
+a function can be used as an argument to another function to provide the additional
+functionality.In JavaScript HOF can be implemeneted using nameless function or 
+arrow function.
+
+->filter()
+->map()
+->reduce() 
+
+->filter() with nameless function:
+=================================
+
+
+Ex1:
+==
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>High Order functions</tt></h1>
+    <hr>
+    </center>
+    <script>
+        const a =[11,12,13,14,15,16,17,18,19]
+        const b=a.filter(function(x1){
+            if(x1%2==0)
+            {
+                return x1
+            }
+        })
+        document.write("the even elements are:"+b)
+    </script>
+   
+    
+    
+</body>
+</html>
+
+filter() function with arrow function(=>):
+==========================================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>High Order functions</tt></h1>
+    <hr>
+    </center>
+    <script>
+        const a =[11,12,13,14,15,16,17,18,19,24,28]
+        const b=a.filter(x1=>x1%2==0)
+        document.write("The even elements are:"+b)
+  
+    </script>
+   
+    
+    
+</body>
+</html>
+
+
+map() with name_less function:
+=============================
+
+Ex1:
+===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>High Order functions</tt></h1>
+    <hr>
+    </center>
+    <script>
+        const a =[11,12,13,14,15,16,17,18,19,24,28]
+        const b=a.map(function(y1){
+            return y1+1500
+        })
+        document.write("The result_set is:"+b)
+      
+  
+    </script>
+   
+    
+    
+</body>
+</html>
+
+
+map() with arrow function:
+=========================
+
+Ex1:
+==
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <center>
+        <hr>
+    <h1><tt>High Order functions</tt></h1>
+    <hr>
+    </center>
+    <script>
+        const a =[11,12,13,14,15,16,17,18,19,24,28]
+        const b=a.map(y1=>y1*5)
+        document.write("The result_set is:"+b)
+    </script>    
+</body>
+</html>
+
+
+reduce():
+========
+
+
+
+
